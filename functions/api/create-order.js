@@ -231,6 +231,8 @@ export async function onRequestPost({ request, env }) {
     });
   } catch (err) {
     console.error('POST /api/create-order error:', err);
-    return errorResponse(err?.message || 'Could not create payment order. Please try again.', 500, 'ORDER_CREATE_FAILED');
+    const status = err?.status === 401 ? 401 : 500;
+    const code = err?.code || 'ORDER_CREATE_FAILED';
+    return errorResponse(err?.message || 'Could not create payment order. Please try again.', status, code);
   }
 }

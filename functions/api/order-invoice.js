@@ -35,7 +35,7 @@ export async function onRequestGet({ request, env }) {
         tagline: 'Handmade Woolen Rangoli by Rupali',
         proprietor: 'Rupali Raju Shirsath',
         phone: '+91 9403164798',
-        email: env.STORE_EMAIL || 'ruprajtech@gmail.com',
+        email: env.STORE_EMAIL || 'ruprajcollection@gmail.com',
         address: 'Aakar Elite, Near Ved Mandir, Tidke Colony, Nashik - 422002, Maharashtra, India',
         website: env.SITE_URL || 'https://ruprajcollection.pages.dev',
       },

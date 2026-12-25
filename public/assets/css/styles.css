@@ -49,6 +49,7 @@ html[lang="mr"] {
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -812,6 +813,20 @@ button { cursor: pointer; }
 }
 .footer-credit a { color: var(--gold-bright); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .footer-credit .heart { color: #ff6b81; }
+.social-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.social-link {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 0.82rem; font-weight: 600; color: #f4e6d8;
+  background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(240, 180, 76, 0.32);
+  padding: 7px 12px; border-radius: var(--radius-full);
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.social-link:hover { background: rgba(240, 180, 76, 0.22); border-color: var(--gold-bright); color: #fff; }
+.social-link-light {
+  color: var(--maroon); background: var(--maroon-soft); border-color: #e4c4ca;
+  justify-content: flex-start;
+}
+.social-link-light:hover { background: var(--maroon); color: #fff; border-color: var(--maroon); }
 
 /* Invoice Sheet (Screen + Print PDF) */
 .invoice-wrap { max-width: 820px; margin: 0 auto; }

@@ -9,7 +9,9 @@ const PUBLIC = path.join(ROOT, 'public');
 const SITE_URL = 'https://ruprajcollection.pages.dev';
 const PHONE = '+91 9403164798';
 const WA_NUMBER = '919403164798';
-const EMAIL = 'ruprajtech@gmail.com';
+const EMAIL = 'ruprajcollection@gmail.com';
+const INSTAGRAM_URL = 'https://www.instagram.com/rupraj_collection/';
+const FACEBOOK_URL = 'https://www.facebook.com/share/1AGU9yJCvZ/';
 const ADDRESS = 'Aakar Elite, Near Ved Mandir, Tidke Colony, Nashik - 422002, Maharashtra, India';
 const TODAY = new Date().toISOString().slice(0, 10);
 
@@ -83,6 +85,8 @@ const ICONS = {
   heart: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
   truck: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>`,
   wa: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.12c-.24.68-1.42 1.31-1.95 1.39-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.02.89 2.17.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.21.55.34.07.12.07.72-.17 1.4z"/></svg>`,
+  instagram: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>`,
+  facebook: `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>`,
 };
 
 const CATEGORIES = [
@@ -122,6 +126,7 @@ function orgJsonLd() {
           addressCountry: 'IN',
         },
         founder: { '@type': 'Person', name: 'Rupali Raju Shirsath' },
+        sameAs: [INSTAGRAM_URL, FACEBOOK_URL],
       },
       {
         '@type': 'WebSite',
@@ -287,6 +292,10 @@ function renderLayout({
           <a href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Namaste Rupali! I would like to inquire about woolen rangolis from ruprajcollection.pages.dev.')}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
             ${ICONS.wa} <span>${PHONE}</span>
           </a>
+          <div class="social-row">
+            <a href="${INSTAGRAM_URL}" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram @rupraj_collection">${ICONS.instagram}<span>@rupraj_collection</span></a>
+            <a href="${FACEBOOK_URL}" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook Rupraj Collection By Rupali">${ICONS.facebook}<span>Facebook</span></a>
+          </div>
         </div>
 
         <div>
@@ -904,21 +913,27 @@ writeFile(
 
     <section class="section-tight">
       <div class="container">
-        <div id="checkout-success" class="card-panel" style="max-width:680px;margin:0 auto;text-align:center;" hidden>
-          <div style="font-size:3.2rem;margin-bottom:8px;">🎉</div>
-          <h2 style="font-size:2rem;color:var(--green);margin-bottom:10px;" data-i18n="checkout.successTitle">Order Confirmed!</h2>
-          <p style="color:var(--ink-muted);max-width:520px;margin:0 auto 22px;" data-i18n="checkout.successDesc">${esc(i18n.en['checkout.successDesc'])}</p>
-          <div style="background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:18px;text-align:left;max-width:440px;margin:0 auto 24px;font-size:0.94rem;">
+        <div id="checkout-success" class="card-panel" style="max-width:720px;margin:18px auto 36px;text-align:center;padding:42px 32px;border-top:5px solid var(--green);" hidden>
+          <div style="width:68px;height:68px;border-radius:50%;background:var(--green-soft);color:var(--green);display:inline-flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 14px;border:2px solid #b7dec7;">✓</div>
+          <h2 style="font-size:2.15rem;color:var(--green);margin:0 0 8px;" data-i18n="checkout.successTitle">Order Confirmed!</h2>
+          <p style="color:var(--ink-muted);max-width:520px;margin:0 auto 24px;" data-i18n="checkout.successDesc">${esc(i18n.en['checkout.successDesc'])}</p>
+          <div style="background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:20px;text-align:left;max-width:520px;margin:0 auto 24px;font-size:0.94rem;">
             <div style="display:flex;justify-content:space-between;padding:5px 0;"><span>Order ID:</span><strong id="succ-order-id" class="tabular-nums">—</strong></div>
             <div style="display:flex;justify-content:space-between;padding:5px 0;"><span>Invoice No:</span><strong id="succ-invoice-no" class="tabular-nums">—</strong></div>
-            <div style="display:flex;justify-content:space-between;padding:5px 0;"><span>Total Paid:</span><strong id="succ-total" style="color:var(--maroon);" class="tabular-nums">—</strong></div>
-            <div style="display:flex;justify-content:space-between;padding:5px 0;"><span>Est. Delivery:</span><strong>15–20 days</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:5px 0;"><span>Payment ID:</span><strong id="succ-payment-id" class="tabular-nums" style="font-size:0.86rem;">—</strong></div>
+            <div id="succ-items" style="margin:12px 0;padding-top:10px;border-top:1px solid var(--border);"></div>
+            <div style="display:flex;justify-content:space-between;padding:8px 0 4px;border-top:2px solid var(--maroon);font-size:1.08rem;"><span><strong>Total Paid</strong></span><strong id="succ-total" style="color:var(--maroon);" class="tabular-nums">—</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:5px 0;font-size:0.86rem;color:var(--ink-muted);"><span>Est. Delivery:</span><strong>15–20 days (Handmade in Nashik)</strong></div>
+            <div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border);font-size:0.84rem;color:var(--ink-muted);"><strong>Delivering to:</strong><br><span id="succ-address">—</span></div>
           </div>
-          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:20px;">
             <a id="succ-invoice-btn" href="/track-order/" class="btn btn-primary btn-lg" data-i18n="checkout.viewInvoice">View & Download Invoice</a>
-            <a href="/track-order/" class="btn btn-outline btn-lg" data-i18n="checkout.trackLink">Track This Order</a>
+            <a id="succ-track-btn" href="/track-order/" class="btn btn-outline btn-lg" data-i18n="checkout.trackLink">Track This Order</a>
+            <a href="/shop/" class="btn btn-gold btn-lg" data-i18n="cart.continueShopping">Browse Collection</a>
           </div>
-          <p style="margin-top:18px;font-size:0.84rem;color:var(--ink-muted);">📹 Please remember to record an uncut 360° unboxing video while opening your sealed parcel.</p>
+          <div style="background:#fff8ec;border:1px solid #ecc684;border-radius:10px;padding:12px 16px;font-size:0.84rem;color:var(--ink);max-width:520px;margin:0 auto;text-align:left;line-height:1.5;">
+            <strong>📹 Important Unboxing Reminder:</strong> Please record a continuous, uncut 360° unboxing video starting from the sealed parcel shipping label. This is required for any damage or wrong-item claim (within 48 hours of delivery).
+          </div>
         </div>
 
         <div id="checkout-grid" class="two-col-layout">
@@ -1170,6 +1185,11 @@ writeFile(
             <strong>Response Time:</strong> Within 24 hours
           </p>
           <a href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Namaste Rupali! I have a question regarding Rupraj Collection.')}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block" style="margin-top:14px;">${ICONS.wa} Chat Directly on WhatsApp</a>
+          <div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:10px;">
+            <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-light);font-weight:700;">Follow Us</div>
+            <a href="${INSTAGRAM_URL}" target="_blank" rel="noopener noreferrer" class="social-link social-link-light">${ICONS.instagram}<span>Instagram: @rupraj_collection</span></a>
+            <a href="${FACEBOOK_URL}" target="_blank" rel="noopener noreferrer" class="social-link social-link-light">${ICONS.facebook}<span>Facebook: Rupraj Collection By Rupali</span></a>
+          </div>
         </div>
       </div>
     </section>`,

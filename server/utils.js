@@ -157,7 +157,10 @@ export async function createRazorpayOrder({ keyId, keySecret, amountPaise, recei
   const payload = await resp.json().catch(() => ({}));
   if (!resp.ok || !payload.id) {
     const desc = payload?.error?.description || `Razorpay API error (${resp.status})`;
-    throw new Error(desc);
+    const err = new Error(desc);
+    err.status = resp.status === 401 ? 401 : 500;
+    err.code = resp.status === 401 ? 'RAZORPAY_AUTH_FAILED' : 'RAZORPAY_API_ERROR';
+    throw err;
   }
   return payload;
 }

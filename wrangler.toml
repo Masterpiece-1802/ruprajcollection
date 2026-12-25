@@ -14,7 +14,7 @@ migrations_dir = "migrations"
 [vars]
 SITE_URL = "https://ruprajcollection.pages.dev"
 STORE_NAME = "Rupraj Collection"
-STORE_EMAIL = "ruprajtech@gmail.com"
+STORE_EMAIL = "ruprajcollection@gmail.com"
 STORE_PHONE = "+91 9403164798"
 FREE_SHIPPING_THRESHOLD_PAISE = "99900"
 SHIPPING_CHARGE_PAISE = "9900"

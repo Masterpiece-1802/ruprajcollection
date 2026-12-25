@@ -172,18 +172,47 @@
             }
 
             clearCart();
-            if (mainGrid) mainGrid.hidden = true;
+            if (mainGrid) {
+              mainGrid.hidden = true;
+              mainGrid.style.display = 'none';
+            }
+            const pageHero = document.querySelector('.page-hero');
+            if (pageHero) {
+              pageHero.hidden = true;
+              pageHero.style.display = 'none';
+            }
             if (successBox) {
               successBox.hidden = false;
+              successBox.style.display = 'block';
+              const o = vData.order || {};
               const oidEl = document.getElementById('succ-order-id');
               const invEl = document.getElementById('succ-invoice-no');
               const totEl = document.getElementById('succ-total');
               const invBtn = document.getElementById('succ-invoice-btn');
+              const trackBtn = document.getElementById('succ-track-btn');
+              const payEl = document.getElementById('succ-payment-id');
+              const itemsEl = document.getElementById('succ-items');
+              const addrEl = document.getElementById('succ-address');
               if (oidEl) oidEl.textContent = vData.order_id;
               if (invEl) invEl.textContent = vData.invoice_no;
-              if (totEl) totEl.textContent = formatINR(vData.order.total_paise, true);
+              if (totEl) totEl.textContent = formatINR(o.total_paise || 0, true);
+              if (payEl) payEl.textContent = o.razorpay_payment_id || 'Verified';
               if (invBtn) invBtn.href = vData.invoice_url;
-              successBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              if (trackBtn) trackBtn.href = '/track-order/';
+              if (itemsEl && Array.isArray(o.items)) {
+                const { esc } = window.RuprajStore;
+                itemsEl.innerHTML = o.items
+                  .map(
+                    (it) =>
+                      `<div style="display:flex;justify-content:space-between;gap:12px;padding:6px 0;font-size:0.9rem;border-bottom:1px dashed var(--border);"><span>${esc(it.name_en)} × ${Number(it.quantity)}</span><strong class="tabular-nums">${formatINR(it.line_total_paise, true)}</strong></div>`
+                  )
+                  .join('') +
+                  `<div style="display:flex;justify-content:space-between;padding:6px 0;font-size:0.86rem;color:var(--ink-muted);"><span>Pan-India Delivery</span><span class="tabular-nums">${o.shipping_paise === 0 ? 'FREE' : formatINR(o.shipping_paise, true)}</span></div>`;
+              }
+              if (addrEl && o.customer_name) {
+                addrEl.textContent = `${o.customer_name} • ${o.address_line1}${o.address_line2 ? ', ' + o.address_line2 : ''}, ${o.city}, ${o.state} – ${o.pincode} • +91 ${o.customer_phone}`;
+              }
+              window.scrollTo({ top: 0, behavior: 'smooth' });
             }
           } catch (vErr) {
             showError(vErr.message);
