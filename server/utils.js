@@ -81,9 +81,12 @@ export async function hmacSha256Hex(secret, message) {
 }
 
 export async function verifyAdmin(request, env) {
-  const configured = env?.ADMIN_TOKEN;
-  if (!configured || typeof configured !== 'string' || configured.length < 8) {
-    return { ok: false, status: 503, error: 'ADMIN_TOKEN is not configured on the server.' };
+  const configured = typeof env?.ADMIN_TOKEN === 'string' ? env.ADMIN_TOKEN.trim() : '';
+  if (!configured) {
+    return { ok: false, status: 503, error: 'ADMIN_TOKEN is not configured on the server. Please add it in Cloudflare Pages secrets and redeploy.' };
+  }
+  if (configured.length < 8) {
+    return { ok: false, status: 503, error: `ADMIN_TOKEN is too short (${configured.length} chars). Please update it to at least 8 characters and redeploy.` };
   }
   const auth = request.headers.get('Authorization') || '';
   const match = auth.match(/^Bearer\s+(.+)$/i);

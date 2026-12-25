@@ -18,12 +18,18 @@ const TODAY = new Date().toISOString().slice(0, 10);
 const products = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/products.json'), 'utf8'));
 const i18n = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/i18n.json'), 'utf8'));
 
-// Short build hash for cache-busting CSS/JS cleanly
+// Short build hash for cache-busting CSS/JS cleanly (hashes data, CSS, and all JS files)
+const jsDir = path.join(PUBLIC, 'assets/js');
+const jsHash = crypto.createHash('sha1');
+for (const f of fs.readdirSync(jsDir).filter((n) => n.endsWith('.js')).sort()) {
+  jsHash.update(f).update(fs.readFileSync(path.join(jsDir, f), 'utf8'));
+}
 const ver = crypto
   .createHash('sha1')
   .update(JSON.stringify(products))
   .update(JSON.stringify(i18n))
   .update(fs.readFileSync(path.join(PUBLIC, 'assets/css/styles.css'), 'utf8'))
+  .update(jsHash.digest('hex'))
   .digest('hex')
   .slice(0, 8);
 

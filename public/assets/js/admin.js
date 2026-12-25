@@ -26,7 +26,7 @@
     if (res.status === 401) {
       sessionStorage.removeItem(TOKEN_KEY);
       token = '';
-      showLogin('Session expired or invalid admin password.');
+      showLogin(data?.error || 'Session expired or invalid admin password.');
       throw new Error('Unauthorized');
     }
     if (!res.ok || !data?.ok) {
@@ -51,6 +51,12 @@
   }
 
   async function loadAll() {
+    const unlockBtn = document.querySelector('#admin-login-form button[type="submit"]');
+    const wasHidden = appView.hidden;
+    if (unlockBtn && wasHidden) {
+      unlockBtn.disabled = true;
+      unlockBtn.textContent = 'Unlocking...';
+    }
     try {
       const [statsRes, prodRes, ordRes, inqRes] = await Promise.all([
         api('/api/admin/stats'),
@@ -66,8 +72,19 @@
       showApp();
     } catch (err) {
       if (err.message !== 'Unauthorized') {
-        const box = document.getElementById('admin-alert');
-        if (box) { box.innerHTML = `<div class="alert alert-error">${esc(err.message)}</div>`; }
+        if (wasHidden) {
+          sessionStorage.removeItem(TOKEN_KEY);
+          token = '';
+          showLogin(err.message || 'Unable to unlock dashboard right now.');
+        } else {
+          const box = document.getElementById('admin-alert');
+          if (box) { box.innerHTML = `<div class="alert alert-error">${esc(err.message)}</div>`; }
+        }
+      }
+    } finally {
+      if (unlockBtn) {
+        unlockBtn.disabled = false;
+        unlockBtn.textContent = 'Unlock Dashboard';
       }
     }
   }
