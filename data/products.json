@@ -1,0 +1,2291 @@
+[
+  {
+    "id": "rc-lp-001",
+    "sku": "RC-LP-001",
+    "slug": "lakshmi-pavle-red-yellow",
+    "pdfPage": 2,
+    "sortOrder": 1,
+    "price": 100,
+    "pricePaise": 10000,
+    "unit": "pair",
+    "category": "lakshmi-pavle",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "puja"
+    ],
+    "defaultStock": 5,
+    "featured": true,
+    "badge": "bestseller",
+    "size": {
+      "en": "Standard Pair",
+      "hi": "मानक जोड़ी",
+      "mr": "मानक जोडी"
+    },
+    "color": {
+      "en": "Red & Yellow",
+      "hi": "लाल और पीला",
+      "mr": "लाल आणि पिवळा"
+    },
+    "name": {
+      "en": "Lakshmi Pavle – Crimson & Gold",
+      "hi": "लक्ष्मी पगले – लाल और सुनहरा",
+      "mr": "लक्ष्मी पावले – लाल आणि पिवळे"
+    },
+    "description": {
+      "en": "Auspicious handcrafted Goddess Lakshmi footprints in plush crimson wool outlined with festive golden yellow yarn. Place at your main entrance or puja room to invite prosperity during Diwali, Navratri, and housewarmings.",
+      "hi": "गहरे लाल ऊन और सुनहरे पीले बॉर्डर से हस्तनिर्मित शुभ लक्ष्मी पगले। दिवाली, नवरात्रि और गृहप्रवेश पर मुख्य द्वार या पूजा घर के लिए उत्तम।",
+      "mr": "गडद लाल लोकरीवर आकर्षक पिवळ्या किनारीचे हस्तनिर्मित शुभ लक्ष्मी पावले. दिवाळी, नवरात्री आणि गृहप्रवेशासाठी मुख्य दरवाजावर किंवा देवघरासमोर ठेवण्यासाठी उत्तम."
+    },
+    "image": "/assets/images/products/lakshmi-pavle-red-yellow.webp",
+    "thumb": "/assets/images/products/lakshmi-pavle-red-yellow-thumb.webp",
+    "width": 800,
+    "height": 1186,
+    "thumbWidth": 540,
+    "thumbHeight": 801
+  },
+  {
+    "id": "rc-lp-002",
+    "sku": "RC-LP-002",
+    "slug": "lakshmi-pavle-yellow-red",
+    "pdfPage": 3,
+    "sortOrder": 2,
+    "price": 100,
+    "pricePaise": 10000,
+    "unit": "pair",
+    "category": "lakshmi-pavle",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "puja"
+    ],
+    "defaultStock": 5,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Pair",
+      "hi": "मानक जोड़ी",
+      "mr": "मानक जोडी"
+    },
+    "color": {
+      "en": "Yellow & Red",
+      "hi": "पीला और लाल",
+      "mr": "पिवळा आणि लाल"
+    },
+    "name": {
+      "en": "Lakshmi Pavle – Turmeric & Red",
+      "hi": "लक्ष्मी पगले – हल्दी पीला और लाल",
+      "mr": "लक्ष्मी पावले – हळदी पिवळे आणि लाल"
+    },
+    "description": {
+      "en": "Bright turmeric-yellow woolen Lakshmi footprints framed in kumkum-red borders. Lightweight, washable, and designed to stay vibrant festival after festival.",
+      "hi": "हल्दी पीले ऊन और कुमकुम लाल किनारे वाले शुभ लक्ष्मी पगले। हल्के, धोने योग्य और हर त्योहार पर बार-बार उपयोग करने योग्य।",
+      "mr": "हळदी पिवळ्या लोकरीवर कुंकू-लाल किनारीची सुंदर लक्ष्मी पावले. धुण्यास योग्य, हलकी आणि अनेक सणांसाठी पुन्हा वापरता येणारी."
+    },
+    "image": "/assets/images/products/lakshmi-pavle-yellow-red.webp",
+    "thumb": "/assets/images/products/lakshmi-pavle-yellow-red-thumb.webp",
+    "width": 800,
+    "height": 1222,
+    "thumbWidth": 540,
+    "thumbHeight": 825
+  },
+  {
+    "id": "rc-lp-003",
+    "sku": "RC-LP-003",
+    "slug": "lakshmi-pavle-maroon-gold",
+    "pdfPage": 4,
+    "sortOrder": 3,
+    "price": 100,
+    "pricePaise": 10000,
+    "unit": "pair",
+    "category": "lakshmi-pavle",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "puja"
+    ],
+    "defaultStock": 4,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Pair",
+      "hi": "मानक जोड़ी",
+      "mr": "मानक जोडी"
+    },
+    "color": {
+      "en": "Maroon & Gold",
+      "hi": "मरून और सुनहरा",
+      "mr": "महरून आणि पिवळा"
+    },
+    "name": {
+      "en": "Lakshmi Pavle – Royal Maroon & Gold",
+      "hi": "लक्ष्मी पगले – शाही मरून और सुनहरा",
+      "mr": "लक्ष्मी पावले – रॉयल महरून आणि सोनेरी"
+    },
+    "description": {
+      "en": "Rich deep maroon woolen footprints finished with a warm marigold border. Stands out gracefully on light marble, vitrified tile, or wooden thresholds.",
+      "hi": "गहरे शाही मरून ऊन और सुनहरे पीले बॉर्डर में तैयार। हल्के मार्बल या टाइल के फर्श पर बेहद आकर्षक दिखते हैं।",
+      "mr": "गडद महरून रंगाची आणि सोनेरी किनारीची ही पावले मार्बल, टाईल्स किंवा लाकडी उंबऱ्यावर अत्यंत उठून दिसतात."
+    },
+    "image": "/assets/images/products/lakshmi-pavle-maroon-gold.webp",
+    "thumb": "/assets/images/products/lakshmi-pavle-maroon-gold-thumb.webp",
+    "width": 880,
+    "height": 1469,
+    "thumbWidth": 540,
+    "thumbHeight": 901
+  },
+  {
+    "id": "rc-lp-004",
+    "sku": "RC-LP-004",
+    "slug": "lakshmi-pavle-bright-yellow",
+    "pdfPage": 5,
+    "sortOrder": 4,
+    "price": 100,
+    "pricePaise": 10000,
+    "unit": "pair",
+    "category": "lakshmi-pavle",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "puja"
+    ],
+    "defaultStock": 4,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Pair",
+      "hi": "मानक जोड़ी",
+      "mr": "मानक जोडी"
+    },
+    "color": {
+      "en": "Bright Yellow & Maroon",
+      "hi": "चमकीला पीला और मरून",
+      "mr": "चमकदार पिवळा आणि महरून"
+    },
+    "name": {
+      "en": "Lakshmi Pavle – Marigold & Maroon",
+      "hi": "लक्ष्मी पगले – गेंदा पीला और मरून",
+      "mr": "लक्ष्मी पावले – झेंडू पिवळे आणि महरून"
+    },
+    "description": {
+      "en": "Cheerful marigold-yellow woolen Lakshmi footprints neatly edged in deep maroon yarn. A thoughtful Diwali return gift or housewarming blessing.",
+      "hi": "चमकदार गेंदा पीले ऊन और गहरे मरून बॉर्डर वाले शुभ चरण। दिवाली रिटर्न गिफ्ट या गृहप्रवेश के लिए प्यारा उपहार।",
+      "mr": "चमकदार झेंडू पिवळ्या रंगावर गडद महरून किनार असलेली लक्ष्मी पावले. दिवाळी भेट किंवा गृहप्रवेशासाठी सुंदर पर्याय."
+    },
+    "image": "/assets/images/products/lakshmi-pavle-bright-yellow.webp",
+    "thumb": "/assets/images/products/lakshmi-pavle-bright-yellow-thumb.webp",
+    "width": 880,
+    "height": 1525,
+    "thumbWidth": 540,
+    "thumbHeight": 936
+  },
+  {
+    "id": "rc-fl-001",
+    "sku": "RC-FL-001",
+    "slug": "velvet-red-rose-rangoli",
+    "pdfPage": 6,
+    "sortOrder": 5,
+    "price": 150,
+    "pricePaise": 15000,
+    "unit": "single",
+    "category": "floral",
+    "occasions": [
+      "gift",
+      "diwali",
+      "puja"
+    ],
+    "defaultStock": 3,
+    "featured": true,
+    "badge": "popular",
+    "size": {
+      "en": "Medium Single Piece",
+      "hi": "मध्यम एकल पीस",
+      "mr": "मध्यम सिंगल पीस"
+    },
+    "color": {
+      "en": "Red & Forest Green",
+      "hi": "लाल और हरा",
+      "mr": "लाल आणि हिरवा"
+    },
+    "name": {
+      "en": "Velvet Red Rose Woolen Rangoli",
+      "hi": "मखमली लाल गुलाब ऊनी रंगोली",
+      "mr": "मखमली लाल गुलाब लोकरी रांगोळी"
+    },
+    "description": {
+      "en": "Hand-shaded crimson rose with layered petals and lush dark-green leaves outlined in crisp black yarn. Ideal as a centerpiece accent or paired around a mandala.",
+      "hi": "गहरे लाल मखमली गुलाब और हरी पत्तियों की सुंदर हस्तनिर्मित रंगोली। अकेले सजाने या बड़ी मंडला के साथ जोड़ने के लिए उपयुक्त।",
+      "mr": "गडद लाल रंगाचा मखमली गुलाब आणि हिरव्या पानांची सुबक लोकरी रांगोळी. एकटीच किंवा मोठ्या मंडलाभोवती सजावटीसाठी उत्तम."
+    },
+    "image": "/assets/images/products/velvet-red-rose-rangoli.webp",
+    "thumb": "/assets/images/products/velvet-red-rose-rangoli-thumb.webp",
+    "width": 880,
+    "height": 1247,
+    "thumbWidth": 540,
+    "thumbHeight": 765
+  },
+  {
+    "id": "rc-cr-001",
+    "sku": "RC-CR-001",
+    "slug": "yellow-black-leaf-corner-pair",
+    "pdfPage": 7,
+    "sortOrder": 6,
+    "price": 170,
+    "pricePaise": 17000,
+    "unit": "pair",
+    "category": "corner-diya",
+    "occasions": [
+      "diwali",
+      "welcome"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Yellow, Orange & Black",
+      "hi": "पीला, नारंगी और काला",
+      "mr": "पिवळा, नारिंगी आणि काळा"
+    },
+    "name": {
+      "en": "Floral Fan Corner Rangoli Pair – Gold & Noir",
+      "hi": "फ्लोरल कॉर्नर रंगोली जोड़ी – गोल्ड और ब्लैक",
+      "mr": "फ्लोरल कॉर्नर रांगोळी जोडी – सोनेरी व काळी"
+    },
+    "description": {
+      "en": "Symmetrical pair of scalloped fan motifs with yellow-orange petals, green leaves, and bold ivory-black centers. Frames main doorways, temple corners, and sofas effortlessly.",
+      "hi": "पीले-नारंगी पंखुड़ियों और हरी पत्तियों वाली सममित कॉर्नर जोड़ी। मुख्य दरवाजे या मंदिर के दोनों किनारों के लिए शानदार।",
+      "mr": "पिवळ्या-नारिंगी पाकळ्या आणि हिरव्या पानांची आकर्षक कॉर्नर जोडी. मुख्य दरवाजा किंवा देवघराच्या दोन्ही बाजूंना शोभते."
+    },
+    "image": "/assets/images/products/yellow-black-leaf-corner-pair.webp",
+    "thumb": "/assets/images/products/yellow-black-leaf-corner-pair-thumb.webp",
+    "width": 800,
+    "height": 1777,
+    "thumbWidth": 540,
+    "thumbHeight": 1199
+  },
+  {
+    "id": "rc-cr-002",
+    "sku": "RC-CR-002",
+    "slug": "yellow-maroon-leaf-corner-pair",
+    "pdfPage": 8,
+    "sortOrder": 7,
+    "price": 170,
+    "pricePaise": 17000,
+    "unit": "pair",
+    "category": "corner-diya",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "puja"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Yellow, Green & Maroon",
+      "hi": "पीला, हरा और मरून",
+      "mr": "पिवळा, हिरवा आणि महरून"
+    },
+    "name": {
+      "en": "Floral Fan Corner Rangoli Pair – Haldi & Maroon",
+      "hi": "फ्लोरल कॉर्नर रंगोली जोड़ी – हल्दी और मरून",
+      "mr": "फ्लोरल कॉर्नर रांगोळी जोडी – हळदी व महरून"
+    },
+    "description": {
+      "en": "Classic Maharashtrian festive palette combining turmeric yellow petals, fresh green leaves, and deep maroon medallions. Reusable and zero-mess for busy celebrations.",
+      "hi": "हल्दी पीले, ताजे हरे और गहरे मरून रंगों के पारंपरिक मेल से बनी सुंदर कॉर्नर जोड़ी। बिना झंझट के तुरंत सजावट करें।",
+      "mr": "हळदी पिवळा, हिरवा आणि महरून रंगांच्या पारंपरिक संगमातून साकारलेली कॉर्नर जोडी. सणासुदीत पटकन व स्वच्छ सजावट करा."
+    },
+    "image": "/assets/images/products/yellow-maroon-leaf-corner-pair.webp",
+    "thumb": "/assets/images/products/yellow-maroon-leaf-corner-pair-thumb.webp",
+    "width": 800,
+    "height": 1777,
+    "thumbWidth": 540,
+    "thumbHeight": 1199
+  },
+  {
+    "id": "rc-cr-003",
+    "sku": "RC-CR-003",
+    "slug": "white-maroon-leaf-corner-pair",
+    "pdfPage": 9,
+    "sortOrder": 8,
+    "price": 170,
+    "pricePaise": 17000,
+    "unit": "pair",
+    "category": "corner-diya",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "puja"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Ivory, Yellow & Maroon",
+      "hi": "सफेद, पीला और मरून",
+      "mr": "पांढरा, पिवळा आणि महरून"
+    },
+    "name": {
+      "en": "Floral Fan Corner Rangoli Pair – Ivory & Maroon",
+      "hi": "फ्लोरल कॉर्नर रंगोली जोड़ी – आइवरी और मरून",
+      "mr": "फ्लोरल कॉर्नर रांगोळी जोडी – पांढरी व महरून"
+    },
+    "description": {
+      "en": "Graceful ivory-white and golden-yellow corner pair with maroon accents and twin leaves. Looks particularly refined on granite and dark tile floors.",
+      "hi": "हाथीदांत सफेद और सुनहरे पीले रंग में मरून के स्पर्श के साथ। डार्क टाइल्स और ग्रेनाइट फर्श पर अत्यंत सुंदर लगती है।",
+      "mr": "पांढऱ्या आणि पिवळ्या रंगावर महरून किनारीची मोहक कॉर्नर जोडी. डार्क टाईल्स किंवा ग्रॅनाईट फरशीवर खूप सुंदर दिसते."
+    },
+    "image": "/assets/images/products/white-maroon-leaf-corner-pair.webp",
+    "thumb": "/assets/images/products/white-maroon-leaf-corner-pair-thumb.webp",
+    "width": 800,
+    "height": 1785,
+    "thumbWidth": 540,
+    "thumbHeight": 1205
+  },
+  {
+    "id": "rc-fl-002",
+    "sku": "RC-FL-002",
+    "slug": "round-floral-mandala-scallop",
+    "pdfPage": 10,
+    "sortOrder": 9,
+    "price": 250,
+    "pricePaise": 25000,
+    "unit": "single",
+    "category": "floral",
+    "occasions": [
+      "diwali",
+      "puja",
+      "gift"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Medium-Large Round",
+      "hi": "मध्यम-बड़ा गोल",
+      "mr": "मध्यम-मोठी गोल"
+    },
+    "color": {
+      "en": "Red, Gold & Ivory",
+      "hi": "लाल, सुनहरा और सफेद",
+      "mr": "लाल, सोनेरी आणि पांढरा"
+    },
+    "name": {
+      "en": "Scalloped Lotus Mandala – Red & Gold",
+      "hi": "स्कैलप्ड कमल मंडला – लाल और सुनहरा",
+      "mr": "स्कॅलप्ड कमळ मंडला – लाल आणि सोनेरी"
+    },
+    "description": {
+      "en": "A vibrant round centerpiece featuring a six-petal crimson bloom surrounded by mustard gold and ivory-white scalloped edges. Perfect under a brass urli or puja kalash.",
+      "hi": "बीच में लाल छह-पंखुड़ी फूल और चारों ओर सुनहरे व सफेद किनारों वाला सुंदर गोल मंडला। पीतल की उरली या कलश के नीचे रखने के लिए उत्तम।",
+      "mr": "मध्यभागी लाल फूल आणि सभोवताली सोनेरी व पांढऱ्या कडांची गोल मंडला रांगोळी. पितळी उरली किंवा कलशाखाली ठेवण्यासाठी खास."
+    },
+    "image": "/assets/images/products/round-floral-mandala-scallop.webp",
+    "thumb": "/assets/images/products/round-floral-mandala-scallop-thumb.webp",
+    "width": 880,
+    "height": 1202,
+    "thumbWidth": 540,
+    "thumbHeight": 737
+  },
+  {
+    "id": "rc-fl-003",
+    "sku": "RC-FL-003",
+    "slug": "red-hibiscus-jaswand-rangoli",
+    "pdfPage": 11,
+    "sortOrder": 10,
+    "price": 250,
+    "pricePaise": 25000,
+    "unit": "single",
+    "category": "floral",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 3,
+    "featured": true,
+    "badge": "popular",
+    "size": {
+      "en": "Medium-Large Single",
+      "hi": "मध्यम-बड़ा पीस",
+      "mr": "मध्यम-मोठा पीस"
+    },
+    "color": {
+      "en": "Crimson Red & Green",
+      "hi": "लाल और हरा",
+      "mr": "लाल आणि हिरवा"
+    },
+    "name": {
+      "en": "Sacred Red Hibiscus (Jaswand) Rangoli",
+      "hi": "शुभ लाल गुड़हल (जास्वंद) रंगोली",
+      "mr": "शुभ लाल जास्वंद फूल लोकरी रांगोळी"
+    },
+    "description": {
+      "en": "Inspired by Bappa’s favourite offering! Detailed crimson hibiscus (Jaswand) flower crafted with yellow pollen tips and veined green leaves—ideal for Ganeshotsav and daily puja rooms.",
+      "hi": "बप्पा के प्रिय लाल गुड़हल (जास्वंद) फूल से प्रेरित। पीले पराग और हरी पत्तियों के साथ हस्तनिर्मित—गणेशोत्सव और पूजा घर के लिए विशेष।",
+      "mr": "बाप्पाच्या आवडत्या लाल जास्वंदाच्या फुलाची हुबेहूब हस्तनिर्मित लोकरी रांगोळी. गणेशोत्सव, संकष्टी आणि देवघरासाठी खास आकर्षण."
+    },
+    "image": "/assets/images/products/red-hibiscus-jaswand-rangoli.webp",
+    "thumb": "/assets/images/products/red-hibiscus-jaswand-rangoli-thumb.webp",
+    "width": 880,
+    "height": 1213,
+    "thumbWidth": 540,
+    "thumbHeight": 745
+  },
+  {
+    "id": "rc-cr-004",
+    "sku": "RC-CR-004",
+    "slug": "half-mandala-multicolor-pair",
+    "pdfPage": 12,
+    "sortOrder": 11,
+    "price": 170,
+    "pricePaise": 17000,
+    "unit": "pair",
+    "category": "corner-diya",
+    "occasions": [
+      "diwali",
+      "welcome"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Half-Mandala Pair",
+      "hi": "हाफ-मंडला जोड़ी",
+      "mr": "अर्ध-मंडला जोडी"
+    },
+    "color": {
+      "en": "Multicolor Festive",
+      "hi": "बहुरंगी उत्सव",
+      "mr": "बहुरंगी सणसमारंभ"
+    },
+    "name": {
+      "en": "Half-Mandala Door Border Pair – Multicolor",
+      "hi": "हाफ-मंडला डोर बॉर्डर जोड़ी – बहुरंगी",
+      "mr": "अर्ध-मंडला दरवाजा बॉर्डर जोडी – बहुरंगी"
+    },
+    "description": {
+      "en": "Place flat against your doorframe, steps, or wall edge to create an instant festive bloom. Vibrant layers of green, crimson, marigold, and ivory wool.",
+      "hi": "मुख्य दरवाजे की चौखट या सीढ़ियों से सटाकर रखने के लिए रंगीन हाफ-मंडला जोड़ी। हरे, लाल, पीले और सफेद ऊन की चमकदार परतें।",
+      "mr": "दरवाजाच्या चौकटीशी किंवा पायरीशी लावून ठेवण्यासाठी बहुरंगी अर्ध-मंडला जोडी. हिरवा, लाल, केशरी आणि पांढऱ्या रंगांची खुलणारी नक्षी."
+    },
+    "image": "/assets/images/products/half-mandala-multicolor-pair.webp",
+    "thumb": "/assets/images/products/half-mandala-multicolor-pair-thumb.webp",
+    "width": 800,
+    "height": 2176,
+    "thumbWidth": 540,
+    "thumbHeight": 1469
+  },
+  {
+    "id": "rc-cr-005",
+    "sku": "RC-CR-005",
+    "slug": "half-mandala-maroon-yellow-pair",
+    "pdfPage": 13,
+    "sortOrder": 12,
+    "price": 170,
+    "pricePaise": 17000,
+    "unit": "pair",
+    "category": "corner-diya",
+    "occasions": [
+      "diwali",
+      "welcome"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Half-Mandala Pair",
+      "hi": "हाफ-मंडला जोड़ी",
+      "mr": "अर्ध-मंडला जोडी"
+    },
+    "color": {
+      "en": "Maroon, Yellow & White",
+      "hi": "मरून, पीला और सफेद",
+      "mr": "महरून, पिवळा आणि पांढरा"
+    },
+    "name": {
+      "en": "Half-Mandala Door Border Pair – Maroon & Gold",
+      "hi": "हाफ-मंडला डोर बॉर्डर जोड़ी – मरून और सुनहरा",
+      "mr": "अर्ध-मंडला दरवाजा बॉर्डर जोडी – महरून व पिवळा"
+    },
+    "description": {
+      "en": "Traditional maroon, yellow, and cream half-mandala pair designed to hug wall corners, lift entrances, or frame a puja chowki cleanly.",
+      "hi": "पारंपरिक मरून, पीले और क्रीम रंग की हाफ-मंडला जोड़ी। दीवार के किनारों, लिफ्ट लॉबी या पूजा चौकी को सजाने के लिए उपयुक्त।",
+      "mr": "पारंपरिक महरून, पिवळ्या व पांढऱ्या रंगाची अर्ध-मंडला जोडी. भिंतीच्या कडा, फ्लॅटचे दार किंवा पाटाशेजारी ठेवण्यासाठी उत्तम."
+    },
+    "image": "/assets/images/products/half-mandala-maroon-yellow-pair.webp",
+    "thumb": "/assets/images/products/half-mandala-maroon-yellow-pair-thumb.webp",
+    "width": 800,
+    "height": 2209,
+    "thumbWidth": 540,
+    "thumbHeight": 1491
+  },
+  {
+    "id": "rc-cr-006",
+    "sku": "RC-CR-006",
+    "slug": "classic-festive-diya-pair",
+    "pdfPage": 14,
+    "sortOrder": 13,
+    "price": 150,
+    "pricePaise": 15000,
+    "unit": "pair",
+    "category": "corner-diya",
+    "occasions": [
+      "diwali",
+      "puja"
+    ],
+    "defaultStock": 4,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Maroon, Yellow & Orange",
+      "hi": "मरून, पीला और नारंगी",
+      "mr": "महरून, पिवळा आणि नारिंगी"
+    },
+    "name": {
+      "en": "Glowing Festive Diya (Panati) Pair",
+      "hi": "शुभ दीया (पणती) ऊनी रंगोली जोड़ी",
+      "mr": "शुभ पणती लोकरी रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Handcrafted wool panati lamps with glowing orange-yellow flames and deep maroon rays. A timeless Diwali accent for door thresholds, balconies, and office desks.",
+      "hi": "चमकती नारंगी-पीली लौ और गहरे मरून आधार वाली हस्तनिर्मित दीयों की जोड़ी। दिवाली पर प्रवेश द्वार, बालकनी या ऑफिस के लिए सुंदर।",
+      "mr": "तेजस्वी नारिंगी-पिवळ्या ज्योतीच्या सुंदर लोकरी पणत्यांची जोडी. दिवाळीसाठी उंबरा, बाल्कनी किंवा ऑफिस सजावटीकरिता उत्तम."
+    },
+    "image": "/assets/images/products/classic-festive-diya-pair.webp",
+    "thumb": "/assets/images/products/classic-festive-diya-pair-thumb.webp",
+    "width": 800,
+    "height": 1760,
+    "thumbWidth": 540,
+    "thumbHeight": 1188
+  },
+  {
+    "id": "rc-fl-004",
+    "sku": "RC-FL-004",
+    "slug": "yellow-six-petal-flower-pair",
+    "pdfPage": 15,
+    "sortOrder": 14,
+    "price": 130,
+    "pricePaise": 13000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "diwali",
+      "gift",
+      "puja"
+    ],
+    "defaultStock": 4,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Yellow, Red & Green",
+      "hi": "पीला, लाल और हरा",
+      "mr": "पिवळा, लाल आणि हिरवा"
+    },
+    "name": {
+      "en": "Sunshine Six-Petal Flower Pair",
+      "hi": "पीला छह-पंखुड़ी फूल रंगोली जोड़ी",
+      "mr": "सहा पाकळ्यांची पिवळी फूल रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Cheerful six-petal golden-yellow wool blossoms with crimson centers and dark green borders. Budget-friendly festive accents and lovely return gifts.",
+      "hi": "लाल केंद्र और गहरी हरी किनारी वाली छह-पंखुड़ी पीले फूलों की जोड़ी। त्योहारों की सजावट और रिटर्न गिफ्ट के लिए बेहतरीन।",
+      "mr": "लाल मध्यभाग आणि हिरव्या किनारीची सहा पाकळ्यांची पिवळी फुले. सणांच्या सजावटीसाठी व रिटर्न गिफ्टसाठी खास परवडणारी जोडी."
+    },
+    "image": "/assets/images/products/yellow-six-petal-flower-pair.webp",
+    "thumb": "/assets/images/products/yellow-six-petal-flower-pair-thumb.webp",
+    "width": 800,
+    "height": 1740,
+    "thumbWidth": 540,
+    "thumbHeight": 1174
+  },
+  {
+    "id": "rc-fl-005",
+    "sku": "RC-FL-005",
+    "slug": "golden-pinwheel-flower-pair",
+    "pdfPage": 16,
+    "sortOrder": 15,
+    "price": 130,
+    "pricePaise": 13000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "diwali",
+      "gift",
+      "puja"
+    ],
+    "defaultStock": 4,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Golden Ochre & Maroon",
+      "hi": "सुनहरा और मरून",
+      "mr": "सोनेरी आणि महरून"
+    },
+    "name": {
+      "en": "Golden Pinwheel Flower Pair",
+      "hi": "सुनहरा पिनव्हील फूल रंगोली जोड़ी",
+      "mr": "सोनेरी चक्रफूल लोकरी रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Soft swirling golden-ochre marigold blooms neatly traced in rich maroon yarn. Mix and match with larger mandalas or flank your doorway.",
+      "hi": "सुनहरे पीले और गहरे मरून बॉर्डर वाले घूमते फूलों की जोड़ी। बड़ी मंडला के साथ या दरवाजे के दोनों तरफ सजाएं।",
+      "mr": "सोनेरी रंगावर गडद महरून नक्षी असलेली चक्रफुलांची जोडी. मोठ्या रांगोळीसोबत किंवा दाराच्या दोन्ही बाजूंना शोभते."
+    },
+    "image": "/assets/images/products/golden-pinwheel-flower-pair.webp",
+    "thumb": "/assets/images/products/golden-pinwheel-flower-pair-thumb.webp",
+    "width": 800,
+    "height": 1729,
+    "thumbWidth": 540,
+    "thumbHeight": 1167
+  },
+  {
+    "id": "rc-cr-007",
+    "sku": "RC-CR-007",
+    "slug": "lotus-base-diya-pair",
+    "pdfPage": 17,
+    "sortOrder": 16,
+    "price": 150,
+    "pricePaise": 15000,
+    "unit": "pair",
+    "category": "corner-diya",
+    "occasions": [
+      "diwali",
+      "puja"
+    ],
+    "defaultStock": 4,
+    "featured": true,
+    "badge": "bestseller",
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Yellow, Crimson & Flame Orange",
+      "hi": "पीला, लाल और नारंगी",
+      "mr": "पिवळा, लाल आणि केशरी"
+    },
+    "name": {
+      "en": "Lotus-Base Diya (Samai) Pair",
+      "hi": "कमल आधार दीया जोड़ी",
+      "mr": "कमळ पाकळ्यांवरील पणती जोडी"
+    },
+    "description": {
+      "en": "Our beloved Diwali bestseller! Twin golden diya bowls resting on crimson-and-gold lotus petals with radiant sculpted flames. Safe around kids and pets.",
+      "hi": "हमारा सबसे लोकप्रिय दिवाली डिज़ाइन! लाल-सुनहरे कमल की पंखुड़ियों पर सजे दो दीयों की जोड़ी। बच्चों और पालतू जानवरों के लिए सुरक्षित।",
+      "mr": "आमचे सर्वाधिक पसंत केले जाणारे दिवाळी डिझाइन! लाल-सोनेरी कमळाच्या पाकळ्यांवर सजलेली पणत्यांची जोडी. लहान मुलांसाठी पूर्णपणे सुरक्षित."
+    },
+    "image": "/assets/images/products/lotus-base-diya-pair.webp",
+    "thumb": "/assets/images/products/lotus-base-diya-pair-thumb.webp",
+    "width": 810,
+    "height": 907,
+    "thumbWidth": 540,
+    "thumbHeight": 606
+  },
+  {
+    "id": "rc-fl-006",
+    "sku": "RC-FL-006",
+    "slug": "pink-scalloped-daisy-rangoli",
+    "pdfPage": 18,
+    "sortOrder": 17,
+    "price": 150,
+    "pricePaise": 15000,
+    "unit": "single",
+    "category": "floral",
+    "occasions": [
+      "gift",
+      "puja",
+      "diwali"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Medium Single",
+      "hi": "मध्यम एकल पीस",
+      "mr": "मध्यम सिंगल पीस"
+    },
+    "color": {
+      "en": "Rani Pink, Yellow & Green",
+      "hi": "रानी गुलाबी, पीला और हरा",
+      "mr": "राणी गुलाबी, पिवळा आणि हिरवा"
+    },
+    "name": {
+      "en": "Rani Pink Sunrise Daisy Rangoli",
+      "hi": "रानी गुलाबी सनराइज डेज़ी रंगोली",
+      "mr": "राणी गुलाबी सूर्यकिरण फूल रांगोळी"
+    },
+    "description": {
+      "en": "Delicate pink scalloped petals rising over a glowing orange-yellow sun with emerald leaf curls. Brings soft pastel charm to puja shelves and gift boxes.",
+      "hi": "गुलाबी पंखुड़ियों, नारंगी-पीले सूर्य और हरी पत्तियों के सुंदर घुमाव वाली रंगोली। उपहार और पूजा कक्ष के लिए आकर्षक।",
+      "mr": "गुलाबी पाकळ्या, पिवळे-नारिंगी तेज आणि हिरव्या वेलींची नाजूक कलाकुसर असलेली रांगोळी. भेटवस्तू व देवघरासाठी सुरेख."
+    },
+    "image": "/assets/images/products/pink-scalloped-daisy-rangoli.webp",
+    "thumb": "/assets/images/products/pink-scalloped-daisy-rangoli-thumb.webp",
+    "width": 1000,
+    "height": 754,
+    "thumbWidth": 540,
+    "thumbHeight": 407
+  },
+  {
+    "id": "rc-fl-007",
+    "sku": "RC-FL-007",
+    "slug": "pink-lotus-single-rangoli",
+    "pdfPage": 19,
+    "sortOrder": 18,
+    "price": 150,
+    "pricePaise": 15000,
+    "unit": "single",
+    "category": "floral",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 4,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Medium Single",
+      "hi": "मध्यम एकल पीस",
+      "mr": "मध्यम सिंगल पीस"
+    },
+    "color": {
+      "en": "Soft Pink & Green",
+      "hi": "हल्का गुलाबी और हरा",
+      "mr": "फिकट गुलाबी आणि हिरवा"
+    },
+    "name": {
+      "en": "Blooming Pink Lotus Rangoli (Single)",
+      "hi": "खिलता गुलाबी कमल रंगोली (एकल)",
+      "mr": "उमलेले गुलाबी कमळ रांगोळी (सिंगल)"
+    },
+    "description": {
+      "en": "Hand-layered pastel pink and rani-rose lotus petals resting on lush green leaves. Symbol of purity and Goddess Lakshmi—perfect for Friday puja and Varalakshmi.",
+      "hi": "लक्ष्मी पूजन और वरलक्ष्मी के लिए शुभ गुलाबी कमल की हस्तनिर्मित रंगोली। हरी पत्तियों पर कोमल और गहरे गुलाबी रंगों का सुंदर संगम।",
+      "mr": "महालक्ष्मी पूजन आणि शुभ कार्यासाठी साक्षात पावित्र्याचे प्रतीक असलेले गुलाबी कमळ. मऊ लोकरीने विणलेले सुरेख रूप."
+    },
+    "image": "/assets/images/products/pink-lotus-single-rangoli.webp",
+    "thumb": "/assets/images/products/pink-lotus-single-rangoli-thumb.webp",
+    "width": 880,
+    "height": 1170,
+    "thumbWidth": 540,
+    "thumbHeight": 718
+  },
+  {
+    "id": "rc-fl-008",
+    "sku": "RC-FL-008",
+    "slug": "pink-lotus-pair-rangoli",
+    "pdfPage": 20,
+    "sortOrder": 19,
+    "price": 200,
+    "pricePaise": 20000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "puja",
+      "diwali",
+      "welcome"
+    ],
+    "defaultStock": 4,
+    "featured": true,
+    "badge": "popular",
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Soft Pink & Green",
+      "hi": "हल्का गुलाबी और हरा",
+      "mr": "फिकट गुलाबी आणि हिरवा"
+    },
+    "name": {
+      "en": "Twin Pink Lotus Rangoli Pair",
+      "hi": "गुलाबी कमल रंगोली जोड़ी",
+      "mr": "गुलाबी कमळ रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Harmonious pair of blooming pink woolen lotuses framed by green leaf bases. Place on either side of your altar, entrance threshold, or dining centerpiece.",
+      "hi": "खिलते गुलाबी कमलों की सुंदर जोड़ी। पूजा वेदी, मुख्य द्वार या गृहप्रवेश के दोनों तरफ सजाने के लिए उपयुक्त।",
+      "mr": "दोन उमलेल्या गुलाबी कमळांची देखणी जोडी. देवघर, मुख्य दरवाजा किंवा गृहप्रवेशासाठी दोन्ही बाजूंना ठेवण्यास उत्तम."
+    },
+    "image": "/assets/images/products/pink-lotus-pair-rangoli.webp",
+    "thumb": "/assets/images/products/pink-lotus-pair-rangoli-thumb.webp",
+    "width": 880,
+    "height": 1175,
+    "thumbWidth": 540,
+    "thumbHeight": 721
+  },
+  {
+    "id": "rc-gc-001",
+    "sku": "RC-GC-001",
+    "slug": "peacock-suswagatam-welcome-mat",
+    "pdfPage": 21,
+    "sortOrder": 20,
+    "price": 1000,
+    "pricePaise": 100000,
+    "unit": "single",
+    "category": "grand-centerpiece",
+    "occasions": [
+      "welcome",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": true,
+    "badge": "artisan",
+    "size": {
+      "en": "Large Welcome Mat",
+      "hi": "बड़ा स्वागत मैट",
+      "mr": "मोठे स्वागत मॅट"
+    },
+    "color": {
+      "en": "Peacock Blue, Green & Gold",
+      "hi": "मोरनी नीला, हरा और सुनहरा",
+      "mr": "मोरपंखी निळा, हिरवा आणि सोनेरी"
+    },
+    "name": {
+      "en": "Royal Peacock “Suswagatam” Welcome Rangoli",
+      "hi": "शाही मोर “सुस्वागतम” स्वागत रंगोली",
+      "mr": "शाही मोर “सुस्वागतम” स्वागत रांगोळी"
+    },
+    "description": {
+      "en": "A show-stopping welcome piece featuring an intricately shaded peacock with fanning emerald feathers beside traditional golden “सुस्वागतम” calligraphy. Ships with FREE delivery!",
+      "hi": "पंख फैलाए मोर और सुनहरी “सुस्वागतम” लिखावट के साथ अद्वितीय स्वागत रंगोली। शादी, गृहप्रवेश और त्योहारों के लिए—मुफ्त डिलीवरी के साथ!",
+      "mr": "पिसारा फुलवलेला सुंदर मोर आणि सोनेरी “सुस्वागतम” अक्षरांसह राजेशाही स्वागत रांगोळी. लग्न, गृहप्रवेश व सणांसाठी खास—मोफत डिलिव्हरीसह!"
+    },
+    "image": "/assets/images/products/peacock-suswagatam-welcome-mat.webp",
+    "thumb": "/assets/images/products/peacock-suswagatam-welcome-mat-thumb.webp",
+    "width": 800,
+    "height": 1522,
+    "thumbWidth": 540,
+    "thumbHeight": 1027
+  },
+  {
+    "id": "rc-ch-001",
+    "sku": "RC-CH-001",
+    "slug": "swastik-chaurang-cover-red-yellow-17",
+    "pdfPage": 22,
+    "sortOrder": 21,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "17 × 17 inches",
+      "hi": "17 × 17 इंच",
+      "mr": "17 × 17 इंच"
+    },
+    "color": {
+      "en": "Red, Yellow & Ivory",
+      "hi": "लाल, पीला और सफेद",
+      "mr": "लाल, पिवळा आणि पांढरा"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Crimson & Gold (17×17 in)",
+      "hi": "स्वस्तिक चौरंग कवर – लाल और सुनहरा (17×17 इंच)",
+      "mr": "स्वस्तिक चौरंग कव्हर – लाल व पिवळा (17×17 इंच)"
+    },
+    "description": {
+      "en": "Fitted handcrafted woolen chaurang/pat cover crowned with an auspicious red Swastik and rich tasseled side fringes. Designed for 17×17 inch wooden puja stools.",
+      "hi": "17×17 इंच के चौरंग के लिए शुभ लाल स्वस्तिक और सुंदर झालर वाला हस्तनिर्मित ऊनी कवर। पूजा और सत्यनारायण के लिए उत्तम।",
+      "mr": "17×17 इंचाच्या चौरंगासाठी शुभ स्वस्तिक आणि भरगच्च झालर असलेले हस्तनिर्मित लोकरी कव्हर. सत्यनारायण, गौरी-गणपती व पूजेसाठी खास."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-red-yellow-17.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-red-yellow-17-thumb.webp",
+    "width": 880,
+    "height": 1149,
+    "thumbWidth": 540,
+    "thumbHeight": 705
+  },
+  {
+    "id": "rc-ch-002",
+    "sku": "RC-CH-002",
+    "slug": "swastik-chaurang-cover-yellow-red-16",
+    "pdfPage": 23,
+    "sortOrder": 22,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "16 × 16 inches",
+      "hi": "16 × 16 इंच",
+      "mr": "16 × 16 इंच"
+    },
+    "color": {
+      "en": "Yellow, Red & White",
+      "hi": "पीला, लाल और सफेद",
+      "mr": "पिवळा, लाल आणि पांढरा"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Haldi & Crimson (16×16 in)",
+      "hi": "स्वस्तिक चौरंग कवर – हल्दी पीला और लाल (16×16 इंच)",
+      "mr": "स्वस्तिक चौरंग कव्हर – हळदी पिवळा व लाल (16×16 इंच)"
+    },
+    "description": {
+      "en": "Bright turmeric-yellow woolen chaurang cover with bold crimson Swastik and full vertical fringe skirt. Tailored snugly for 16×16 inch chaurangs.",
+      "hi": "16×16 इंच के चौरंग के लिए हल्दी पीले और लाल रंग का शुभ स्वस्तिक ऊनी कवर। हर पूजा अवसर को बनाए भव्य।",
+      "mr": "16×16 इंचाच्या चौरंगासाठी हळदी पिवळे आणि लाल रंगाचे स्वस्तिक कव्हर. देवपूजा आणि सणसमारंभांना देते पारंपरिक रूप."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-yellow-red-16.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-yellow-red-16-thumb.webp",
+    "width": 880,
+    "height": 1197,
+    "thumbWidth": 540,
+    "thumbHeight": 734
+  },
+  {
+    "id": "rc-ch-003",
+    "sku": "RC-CH-003",
+    "slug": "swastik-puja-aasan-mat-pair",
+    "pdfPage": 24,
+    "sortOrder": 23,
+    "price": 800,
+    "pricePaise": 80000,
+    "unit": "pair",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Rectangular Pair",
+      "hi": "आयताकार जोड़ी",
+      "mr": "आयताकृती जोडी"
+    },
+    "color": {
+      "en": "Saffron, Orange & Maroon",
+      "hi": "केसरिया, नारंगी और मरून",
+      "mr": "केशरी, नारिंगी आणि महरून"
+    },
+    "name": {
+      "en": "Swastik Puja Aasan / Pat Cover Pair – Saffron",
+      "hi": "स्वस्तिक पूजा आसन / पाट कवर जोड़ी – केसरिया",
+      "mr": "स्वस्तिक पूजा आसन / पाट कव्हर जोडी – केशरी"
+    },
+    "description": {
+      "en": "Set of two matching fringed rectangular woolen mats embroidered with sacred maroon Swastiks. Ideal for twin pat seats during weddings, puja, or Satyanarayan.",
+      "hi": "शुभ मरून स्वस्तिक और सुंदर झालर वाले दो आयताकार पूजा आसनों की जोड़ी। विवाह, पूजा और सत्यनारायण के लिए उत्तम।",
+      "mr": "शुभ महरून स्वस्तिक आणि आकर्षक झालर असलेल्या दोन पाटाच्या आसनांची जोडी. लग्न, हळद, पूजा व सत्यनारायणासाठी अत्यंत उपयुक्त."
+    },
+    "image": "/assets/images/products/swastik-puja-aasan-mat-pair.webp",
+    "thumb": "/assets/images/products/swastik-puja-aasan-mat-pair-thumb.webp",
+    "width": 800,
+    "height": 1817,
+    "thumbWidth": 540,
+    "thumbHeight": 1226
+  },
+  {
+    "id": "rc-pu-001",
+    "sku": "RC-PU-001",
+    "slug": "u-shape-chaurang-rangoli-orange",
+    "pdfPage": 25,
+    "sortOrder": 24,
+    "price": 950,
+    "pricePaise": 95000,
+    "unit": "single",
+    "category": "puja-decor",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": true,
+    "badge": "bestseller",
+    "size": {
+      "en": "Large U-Shape Surround",
+      "hi": "बड़ा U-आकार घेरा",
+      "mr": "मोठी U-आकाराची रांगोळी"
+    },
+    "color": {
+      "en": "Yellow, Orange & Red",
+      "hi": "पीला, नारंगी और लाल",
+      "mr": "पिवळा, नारिंगी आणि लाल"
+    },
+    "name": {
+      "en": "U-Shape Chaurang Surround Rangoli – Flame Gold",
+      "hi": "U-आकार चौरंग घेरा रंगोली – केसरिया स्वर्ण",
+      "mr": "U-आकाराची चौरंग रांगोळी – केशरी सोनेरी"
+    },
+    "description": {
+      "en": "Designed to wrap gracefully around three sides of your puja chaurang or Ganpati/Gauri idol, featuring radiating flame petals, green borders, and a central sacred Swastik.",
+      "hi": "चौरंग या गणेश/गौरी प्रतिमा के तीन ओर सजने वाली भव्य U-आकार ऊनी रंगोली। चमकती ज्वाला पंखुड़ियाँ और शुभ स्वस्तिक के साथ।",
+      "mr": "चौरंग, गणपती किंवा गौरीच्या तीन बाजूंना सुंदररीत्या सजणारी U-आकाराची लोकरी रांगोळी. आकर्षक पाकळ्या आणि शुभ स्वस्तिक नक्षीसह."
+    },
+    "image": "/assets/images/products/u-shape-chaurang-rangoli-orange.webp",
+    "thumb": "/assets/images/products/u-shape-chaurang-rangoli-orange-thumb.webp",
+    "width": 1000,
+    "height": 1000,
+    "thumbWidth": 540,
+    "thumbHeight": 540
+  },
+  {
+    "id": "rc-fl-009",
+    "sku": "RC-FL-009",
+    "slug": "sunflower-pair-orange-yellow",
+    "pdfPage": 26,
+    "sortOrder": 25,
+    "price": 250,
+    "pricePaise": 25000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "diwali",
+      "gift",
+      "welcome"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Orange, Yellow & Brown",
+      "hi": "नारंगी, पीला और भूरा",
+      "mr": "नारिंगी, पिवळा आणि तपकिरी"
+    },
+    "name": {
+      "en": "Radiant Sunflower Woolen Rangoli Pair",
+      "hi": "चमकदार सूरजमुखी ऊनी रंगोली जोड़ी",
+      "mr": "सूर्यफूल लोकरी रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Bright joyful sunflower pair crafted in layered golden-orange yarn with plush deep brown centers. Instantly lifts entryways, halls, and festive balconies.",
+      "hi": "नारंगी-पीले ऊन और गहरे भूरे केंद्र वाली खुशियों भरी सूरजमुखी जोड़ी। प्रवेश द्वार और हॉल की सजावट में चमक भर देती है।",
+      "mr": "चमकदार केशरी-पिवळ्या पाकळ्या आणि गडद तपकिरी मध्यभागाची सूर्यफूल जोडी. हॉल, प्रवेशद्वार व बाल्कनीला देते प्रसन्न लुक."
+    },
+    "image": "/assets/images/products/sunflower-pair-orange-yellow.webp",
+    "thumb": "/assets/images/products/sunflower-pair-orange-yellow-thumb.webp",
+    "width": 880,
+    "height": 1487,
+    "thumbWidth": 540,
+    "thumbHeight": 913
+  },
+  {
+    "id": "rc-fl-010",
+    "sku": "RC-FL-010",
+    "slug": "radial-sunburst-flower-pair",
+    "pdfPage": 27,
+    "sortOrder": 26,
+    "price": 250,
+    "pricePaise": 25000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "diwali",
+      "puja",
+      "gift"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Red, Gold & Green",
+      "hi": "लाल, सुनहरा और हरा",
+      "mr": "लाल, सोनेरी आणि हिरवा"
+    },
+    "name": {
+      "en": "12-Petal Radial Sunburst Pair",
+      "hi": "12-पंखुड़ी सनबर्स्ट फूल रंगोली जोड़ी",
+      "mr": "12 पाकळ्यांची नक्षीदार फूल रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Intricately outlined 12-petal floral medallions blending crimson, marigold yellow, and forest green rims. Rich traditional detail for living rooms and steps.",
+      "hi": "लाल, पीले और गहरे हरे बॉर्डर में बारीक 12 पंखुड़ियों वाले दो सुंदर फूल। बैठक और सीढ़ियों के लिए पारंपरिक आकर्षण।",
+      "mr": "लाल, पिवळा आणि हिरव्या किनारीत विणलेली 12 पाकळ्यांची सुबक फुले. बैठकीच्या खोलीत व पायऱ्यांवर अत्यंत देखणी दिसतात."
+    },
+    "image": "/assets/images/products/radial-sunburst-flower-pair.webp",
+    "thumb": "/assets/images/products/radial-sunburst-flower-pair-thumb.webp",
+    "width": 1000,
+    "height": 1116,
+    "thumbWidth": 540,
+    "thumbHeight": 603
+  },
+  {
+    "id": "rc-fl-011",
+    "sku": "RC-FL-011",
+    "slug": "ivory-maroon-flower-pair",
+    "pdfPage": 28,
+    "sortOrder": 27,
+    "price": 250,
+    "pricePaise": 25000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "diwali",
+      "puja",
+      "gift"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Ivory White, Gold & Maroon",
+      "hi": "सफेद, पीला और मरून",
+      "mr": "पांढरा, पिवळा आणि महरून"
+    },
+    "name": {
+      "en": "Ivory & Maroon Classic Flower Pair",
+      "hi": "आइवरी और मरून क्लासिक फूल जोड़ी",
+      "mr": "पांढऱ्या व महरून रंगाची फूल रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Crisp ivory-white scalloped petals glowing with golden centers and deep maroon edging. Clean, timeless elegance that matches any home decor.",
+      "hi": "सफेद पंखुड़ियों, सुनहरे केंद्र और गहरे मरून बॉर्डर वाली क्लासिक जोड़ी। हर तरह की घर की सजावट के साथ मेल खाती है।",
+      "mr": "पांढऱ्या शुभ्र पाकळ्या, सोनेरी मध्यभाग आणि गडद महरून किनारीची मोहक जोडी. कोणत्याही घराच्या सजावटीशी सुंदर जुळते."
+    },
+    "image": "/assets/images/products/ivory-maroon-flower-pair.webp",
+    "thumb": "/assets/images/products/ivory-maroon-flower-pair-thumb.webp",
+    "width": 800,
+    "height": 1667,
+    "thumbWidth": 540,
+    "thumbHeight": 1125
+  },
+  {
+    "id": "rc-fl-012",
+    "sku": "RC-FL-012",
+    "slug": "twin-flower-doorway-panel-pair",
+    "pdfPage": 29,
+    "sortOrder": 28,
+    "price": 600,
+    "pricePaise": 60000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "welcome",
+      "diwali",
+      "puja"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Large Panel Pair",
+      "hi": "बड़ी पैनल जोड़ी",
+      "mr": "मोठी पॅनेल जोडी"
+    },
+    "color": {
+      "en": "Yellow, Maroon & Green",
+      "hi": "पीला, मरून और हरा",
+      "mr": "पिवळा, महरून आणि हिरवा"
+    },
+    "name": {
+      "en": "Twin Blossom Doorway Panel Pair",
+      "hi": "युगल फूल द्वार पैनल जोड़ी",
+      "mr": "जोडफूल दरवाजा पॅनेल जोडी"
+    },
+    "description": {
+      "en": "Statement pair of vertical panels featuring marigold-yellow and velvet-maroon blooms anchored by lush green leaves. Designed to frame grand doors and wedding mandaps.",
+      "hi": "पीले और मरून युगल फूलों व हरी पत्तियों वाले भव्य वर्टिकल पैनलों की जोड़ी। मुख्य दरवाजे और विवाह मंडप की सजावट के लिए शानदार।",
+      "mr": "पिवळ्या व महरून रंगाच्या जोडफुलांचे भव्य पॅनेल जोडीने. मुख्य दरवाजा, लग्नमंडप किंवा देवघराच्या बाजूने ठेवल्यास खूप भव्य दिसतात."
+    },
+    "image": "/assets/images/products/twin-flower-doorway-panel-pair.webp",
+    "thumb": "/assets/images/products/twin-flower-doorway-panel-pair-thumb.webp",
+    "width": 1000,
+    "height": 1247,
+    "thumbWidth": 540,
+    "thumbHeight": 674
+  },
+  {
+    "id": "rc-fl-013",
+    "sku": "RC-FL-013",
+    "slug": "twin-flower-doorway-panel-single",
+    "pdfPage": 30,
+    "sortOrder": 29,
+    "price": 300,
+    "pricePaise": 30000,
+    "unit": "single",
+    "category": "floral",
+    "occasions": [
+      "welcome",
+      "diwali",
+      "puja"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Single Panel",
+      "hi": "एकल पैनल",
+      "mr": "सिंगल पॅनेल"
+    },
+    "color": {
+      "en": "Yellow, Maroon & Green",
+      "hi": "पीला, मरून और हरा",
+      "mr": "पिवळा, महरून आणि हिरवा"
+    },
+    "name": {
+      "en": "Twin Blossom Accent Panel (Single)",
+      "hi": "युगल फूल एक्सेंट पैनल (एकल)",
+      "mr": "जोडफूल रांगोळी पॅनेल (सिंगल)"
+    },
+    "description": {
+      "en": "Single vertical woolen panel displaying twin golden-yellow and maroon blooms framed by leaves. Great for narrow apartment corridors, shelves, or side tables.",
+      "hi": "पीले और मरून फूलों व हरी पत्तियों का एक सुंदर लंबा पैनल। छोटे कॉरिडोर, अलमारी या साइड टेबल के लिए उपयुक्त।",
+      "mr": "पिवळ्या व महरून जोडफुलांचा एकल उभा पॅनेल. अरुंद कॉरिडॉर, शेल्फ किंवा साईड टेबलसाठी अगदी योग्य."
+    },
+    "image": "/assets/images/products/twin-flower-doorway-panel-single.webp",
+    "thumb": "/assets/images/products/twin-flower-doorway-panel-single-thumb.webp",
+    "width": 800,
+    "height": 1704,
+    "thumbWidth": 540,
+    "thumbHeight": 1150
+  },
+  {
+    "id": "rc-fl-014",
+    "sku": "RC-FL-014",
+    "slug": "maroon-red-marigold-pair",
+    "pdfPage": 31,
+    "sortOrder": 30,
+    "price": 250,
+    "pricePaise": 25000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "diwali",
+      "puja",
+      "gift"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Crimson, Maroon & Gold",
+      "hi": "लाल, मरून और सुनहरा",
+      "mr": "लाल, महरून आणि सोनेरी"
+    },
+    "name": {
+      "en": "Royal Crimson Marigold Pair",
+      "hi": "शाही लाल गेंदा फूल जोड़ी",
+      "mr": "रॉयल लाल झेंडू फूल रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Deep jewel-toned crimson and maroon layered blossoms centered with bright saffron-yellow wool. Lush, tactile, and crafted to last through years of Diwali.",
+      "hi": "गहरे लाल और मरून ऊन से बनी भव्य फूलों की जोड़ी। बीच में केसरिया पीले केंद्र के साथ बहुत सुंदर दिखती है।",
+      "mr": "गडद लाल आणि महरून रंगाची भरगच्च पाकळ्यांची जोडी. अनेक वर्षे टिकणारी व धुता येणारी सुंदर कारागिरी."
+    },
+    "image": "/assets/images/products/maroon-red-marigold-pair.webp",
+    "thumb": "/assets/images/products/maroon-red-marigold-pair-thumb.webp",
+    "width": 800,
+    "height": 1639,
+    "thumbWidth": 540,
+    "thumbHeight": 1107
+  },
+  {
+    "id": "rc-fl-015",
+    "sku": "RC-FL-015",
+    "slug": "golden-ochre-flower-pair",
+    "pdfPage": 32,
+    "sortOrder": 31,
+    "price": 250,
+    "pricePaise": 25000,
+    "unit": "pair",
+    "category": "floral",
+    "occasions": [
+      "diwali",
+      "puja",
+      "gift"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Matching Pair",
+      "hi": "मैचिंग जोड़ी",
+      "mr": "मॅचिंग जोडी"
+    },
+    "color": {
+      "en": "Golden Ochre & Green",
+      "hi": "सुनहरा पीला और हरा",
+      "mr": "सोनेरी पिवळा आणि हिरवा"
+    },
+    "name": {
+      "en": "Golden Ochre Lotus-Petal Pair",
+      "hi": "सुनहरा पीला फूल रंगोली जोड़ी",
+      "mr": "सोनेरी पिवळ्या फुलांची रांगोळी जोडी"
+    },
+    "description": {
+      "en": "Warm mustard-gold eight-petal flowers accented by emerald-green cores. Pairs beautifully with brass lamps and marigold garlands.",
+      "hi": "सुनहरे पीले आठ-पंखुड़ी फूल और हरे केंद्र वाली सुंदर जोड़ी। पीतल के दीयों और गेंदे की माला के साथ बेहद आकर्षक।",
+      "mr": "सोनेरी पिवळ्या रंगाची आठ पाकळ्यांची आणि हिरव्या मध्यभागाची फुले. पितळी दिवे आणि झेंडूच्या फुलांसोबत अप्रतिम दिसतात."
+    },
+    "image": "/assets/images/products/golden-ochre-flower-pair.webp",
+    "thumb": "/assets/images/products/golden-ochre-flower-pair-thumb.webp",
+    "width": 800,
+    "height": 1731,
+    "thumbWidth": 540,
+    "thumbHeight": 1169
+  },
+  {
+    "id": "rc-gc-002",
+    "sku": "RC-GC-002",
+    "slug": "hexagonal-floral-mandala-3ft",
+    "pdfPage": 33,
+    "sortOrder": 32,
+    "price": 1200,
+    "pricePaise": 120000,
+    "unit": "single",
+    "category": "grand-centerpiece",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "gift"
+    ],
+    "defaultStock": 1,
+    "featured": true,
+    "badge": "artisan",
+    "size": {
+      "en": "3 Feet Diameter",
+      "hi": "3 फीट व्यास",
+      "mr": "3 फूट व्यास"
+    },
+    "color": {
+      "en": "Yellow, Red, Green & White",
+      "hi": "पीला, लाल, हरा और सफेद",
+      "mr": "पिवळा, लाल, हिरवा आणि पांढरा"
+    },
+    "name": {
+      "en": "Grand Hexagonal Floral Mandala (3 Feet)",
+      "hi": "भव्य षट्कोणीय फूल मंडला (3 फीट)",
+      "mr": "भव्य षटकोनी फूल मंडला रांगोळी (3 फूट)"
+    },
+    "description": {
+      "en": "An heirloom-scale 3-foot handcrafted centerpiece featuring a crimson lotus core framed in crisp white hexagon panels and joyful yellow-green petals. Ships FREE across India!",
+      "hi": "3 फीट आकार की शानदार हस्तनिर्मित मंडला रंगोली। लाल कमल केंद्र, सफेद षट्कोण और पीले-हरे फूलों की परत—संपूर्ण भारत में मुफ्त डिलीवरी!",
+      "mr": "3 फूट आकाराची राजेशाही हस्तनिर्मित मंडला रांगोळी. लाल कमळ, पांढरा षटकोन आणि पिवळ्या-हिरव्या फुलांची अप्रतिम रचना—मोफत डिलिव्हरीसह!"
+    },
+    "image": "/assets/images/products/hexagonal-floral-mandala-3ft.webp",
+    "thumb": "/assets/images/products/hexagonal-floral-mandala-3ft-thumb.webp",
+    "width": 880,
+    "height": 1406,
+    "thumbWidth": 540,
+    "thumbHeight": 863
+  },
+  {
+    "id": "rc-rn-001",
+    "sku": "RC-RN-001",
+    "slug": "festive-umbra-patti-runner-pair",
+    "pdfPage": 34,
+    "sortOrder": 33,
+    "price": 250,
+    "pricePaise": 25000,
+    "unit": "pair",
+    "category": "runners",
+    "occasions": [
+      "welcome",
+      "diwali",
+      "puja"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "21 × 4 inches (Pair)",
+      "hi": "21 × 4 इंच (जोड़ी)",
+      "mr": "21 × 4 इंच (जोडी)"
+    },
+    "color": {
+      "en": "Yellow-Pink & Red-Green",
+      "hi": "पीला-गुलाबी और लाल-हरा",
+      "mr": "पिवळा-गुलाबी आणि लाल-हिरवा"
+    },
+    "name": {
+      "en": "Festive Umbra Patti Runner Pair (21×4 in)",
+      "hi": "उत्सव उंबरा पट्टी रनर जोड़ी (21×4 इंच)",
+      "mr": "उत्सवी उंबरा पट्टी रनर जोडी (21×4 इंच)"
+    },
+    "description": {
+      "en": "Pair of two distinct traditional threshold strips (21×4 inches each)—one floral yellow-magenta and one geometric crimson-green-gold. Ideal for apartment doors or balcony sliders.",
+      "hi": "21×4 इंच की दो अलग डिज़ाइन वाली आकर्षक उंबरा पट्टी जोड़ी। फ्लैट के मुख्य दरवाजे या पूजा घर की चौखट के लिए उत्तम।",
+      "mr": "21×4 इंचाच्या दोन आकर्षक डिझाइनच्या उंबरा पट्ट्यांची जोडी. फ्लॅटचे दार किंवा देवघराच्या उंबऱ्यासाठी उत्तम."
+    },
+    "image": "/assets/images/products/festive-umbra-patti-runner-pair.webp",
+    "thumb": "/assets/images/products/festive-umbra-patti-runner-pair-thumb.webp",
+    "width": 800,
+    "height": 1579,
+    "thumbWidth": 540,
+    "thumbHeight": 1066
+  },
+  {
+    "id": "rc-pu-002",
+    "sku": "RC-PU-002",
+    "slug": "puja-thali-taat-rangoli-mat",
+    "pdfPage": 35,
+    "sortOrder": 34,
+    "price": 150,
+    "pricePaise": 15000,
+    "unit": "single",
+    "category": "puja-decor",
+    "occasions": [
+      "puja",
+      "gift",
+      "diwali"
+    ],
+    "defaultStock": 4,
+    "featured": true,
+    "badge": "popular",
+    "size": {
+      "en": "Fits Standard Thali / Taat",
+      "hi": "मानक थाली के लिए",
+      "mr": "मानक ताटासाठी योग्य"
+    },
+    "color": {
+      "en": "Rani Pink, Yellow & Green",
+      "hi": "रानी गुलाबी, पीला और हरा",
+      "mr": "राणी गुलाबी, पिवळा आणि हिरवा"
+    },
+    "name": {
+      "en": "Festive Puja Thali / Taat Rangoli Mat",
+      "hi": "पूजा थाली / ताट रंगोली मैट",
+      "mr": "सजावटीचे ताट / पूजा थाळी रांगोळी मॅट"
+    },
+    "description": {
+      "en": "Elevate every aarti and festive meal! Simply place your steel or brass thali on this scalloped magenta-and-yellow wool halo. Note: Steel plate shown is for display only.",
+      "hi": "अपनी पूजा थाली या मेहमानों के भोजन ताट को सजाएं। यह गुलाबी-पीली ऊनी झालर हर अवसर को खास बनाती है। (स्टील थाली केवल दर्शाने हेतु।)",
+      "mr": "औक्षणाचे ताट किंवा सणाच्या जेवणाचे ताट अधिक देखणे बनवा. गुलाबी-पिवळ्या पाकळ्यांची ही मॅट प्रत्येक प्रसंग खास करते. (स्टील ताट फक्त प्रदर्शनासाठी.)"
+    },
+    "image": "/assets/images/products/puja-thali-taat-rangoli-mat.webp",
+    "thumb": "/assets/images/products/puja-thali-taat-rangoli-mat-thumb.webp",
+    "width": 1000,
+    "height": 1136,
+    "thumbWidth": 540,
+    "thumbHeight": 614
+  },
+  {
+    "id": "rc-rn-002",
+    "sku": "RC-RN-002",
+    "slug": "golden-marigold-door-runner-36in",
+    "pdfPage": 36,
+    "sortOrder": 35,
+    "price": 400,
+    "pricePaise": 40000,
+    "unit": "single",
+    "category": "runners",
+    "occasions": [
+      "welcome",
+      "diwali",
+      "puja"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "36 inches Long",
+      "hi": "36 इंच लंबा",
+      "mr": "36 इंच लांब"
+    },
+    "color": {
+      "en": "Golden Yellow & Maroon",
+      "hi": "सुनहरा पीला और मरून",
+      "mr": "सोनेरी पिवळा आणि महरून"
+    },
+    "name": {
+      "en": "Golden Marigold Threshold Runner (36 in)",
+      "hi": "सुनहरा गेंदा उंबरा रनर (36 इंच)",
+      "mr": "सोनेरी झेंडू उंबरा पट्टी (36 इंच)"
+    },
+    "description": {
+      "en": "Full 36-inch wide doorway runner woven in warm mustard-gold wool adorned with scalloped crimson rose blooms along a graceful vine. Rolls up compactly for storage.",
+      "hi": "36 इंच लंबा भव्य दरवाजा रनर—सुनहरे पीले आधार पर लाल गुलाबों की बेल। आसानी से रोल करके साल भर संभालकर रखें।",
+      "mr": "36 इंचाची भव्य उंबरा पट्टी—सोनेरी पिवळ्या पार्श्वभूमीवर लाल फुलांची वेल. गुंडाळून ठेवण्यास अतिशय सोपी आणि टिकाऊ."
+    },
+    "image": "/assets/images/products/golden-marigold-door-runner-36in.webp",
+    "thumb": "/assets/images/products/golden-marigold-door-runner-36in-thumb.webp",
+    "width": 800,
+    "height": 1834,
+    "thumbWidth": 540,
+    "thumbHeight": 1238
+  },
+  {
+    "id": "rc-rn-003",
+    "sku": "RC-RN-003",
+    "slug": "umbra-patti-floral-runner-36x8",
+    "pdfPage": 37,
+    "sortOrder": 36,
+    "price": 350,
+    "pricePaise": 35000,
+    "unit": "single",
+    "category": "runners",
+    "occasions": [
+      "welcome",
+      "diwali",
+      "puja"
+    ],
+    "defaultStock": 3,
+    "featured": true,
+    "badge": "bestseller",
+    "size": {
+      "en": "36 × 8 inches",
+      "hi": "36 × 8 इंच",
+      "mr": "36 × 8 इंच"
+    },
+    "color": {
+      "en": "Yellow, Green & Maroon",
+      "hi": "पीला, हरा और मरून",
+      "mr": "पिवळा, हिरवा आणि महरून"
+    },
+    "name": {
+      "en": "Umbra Patti 4-Flower Doorway Runner (36×8 in)",
+      "hi": "उंबरा पट्टी 4-फूल रनर (36×8 इंच)",
+      "mr": "उंबरा पट्टी 4-फूल डिझाइन (36×8 इंच)"
+    },
+    "description": {
+      "en": "Generous 36×8 inch Maharashtrian umbra patti crafted with four lush yellow-red blossoms connected by emerald foliage. Fits standard Indian main door thresholds perfectly.",
+      "hi": "चार खिले पीले-लाल फूलों और हरी पत्तियों से सजी 36×8 इंच की पारंपरिक उंबरा पट्टी। मुख्य प्रवेश द्वार पर एकदम सही फिट होती है।",
+      "mr": "चार टपोऱ्या पिवळ्या-लाल फुलांची आणि हिरव्या पानांची 36×8 इंचाची पारंपरिक उंबरा पट्टी. मुख्य दरवाजाच्या उंबऱ्यासाठी एकदम योग्य माप."
+    },
+    "image": "/assets/images/products/umbra-patti-floral-runner-36x8.webp",
+    "thumb": "/assets/images/products/umbra-patti-floral-runner-36x8-thumb.webp",
+    "width": 800,
+    "height": 1787,
+    "thumbWidth": 540,
+    "thumbHeight": 1206
+  },
+  {
+    "id": "rc-pu-003",
+    "sku": "RC-PU-003",
+    "slug": "naivedyache-paan-banana-leaf-mat",
+    "pdfPage": 38,
+    "sortOrder": 37,
+    "price": 150,
+    "pricePaise": 15000,
+    "unit": "single",
+    "category": "puja-decor",
+    "occasions": [
+      "puja",
+      "gift",
+      "diwali"
+    ],
+    "defaultStock": 4,
+    "featured": true,
+    "badge": "popular",
+    "size": {
+      "en": "Standard Leaf Shape",
+      "hi": "मानक केले का पत्ता",
+      "mr": "मानक केळीचे पान"
+    },
+    "color": {
+      "en": "Lush Banana Leaf Green",
+      "hi": "केला पत्ता हरा",
+      "mr": "हिरवे केळीचे पान"
+    },
+    "name": {
+      "en": "Naivedyache Paan (Sacred Banana Leaf Mat)",
+      "hi": "नैवेद्याचे पान (केला पत्ता ऊनी मैट)",
+      "mr": "नैवेद्याचे पान (लोकरी केळीचे पान)"
+    },
+    "description": {
+      "en": "Handmade green banana-leaf woolen mat crafted specifically for placing daily Naivedya bowls, prasad plates, or Ganpati bhog. Reusable, neat, and easy to rinse.",
+      "hi": "रोज के नैवेद्य, प्रसाद और गणेश भोग रखने के लिए हस्तनिर्मित हरे केले के पत्ते का ऊनी मैट। धोने और पुनः उपयोग करने में आसान।",
+      "mr": "देवाला दररोज नैवेद्य, प्रसाद किंवा बाप्पाचा भोग ठेवण्यासाठी हस्तनिर्मित हिरवे लोकरी केळीचे पान. स्वच्छ, धुण्यास योग्य व पुन्हा वापरता येणारे."
+    },
+    "image": "/assets/images/products/naivedyache-paan-banana-leaf-mat.webp",
+    "thumb": "/assets/images/products/naivedyache-paan-banana-leaf-mat-thumb.webp",
+    "width": 800,
+    "height": 1445,
+    "thumbWidth": 540,
+    "thumbHeight": 976
+  },
+  {
+    "id": "rc-ch-004",
+    "sku": "RC-CH-004",
+    "slug": "swastik-chaurang-cover-royal-blue",
+    "pdfPage": 39,
+    "sortOrder": 38,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Chaurang",
+      "hi": "मानक चौरंग",
+      "mr": "मानक चौरंग"
+    },
+    "color": {
+      "en": "Royal Blue, Ivory & Crimson",
+      "hi": "रॉयल नीला, सफेद और लाल",
+      "mr": "रॉयल निळा, पांढरा आणि लाल"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Royal Blue & Ivory",
+      "hi": "स्वस्तिक चौरंग कवर – रॉयल नीला और सफेद",
+      "mr": "स्वस्तिक चौरंग कव्हर – रॉयल निळा व पांढरा"
+    },
+    "description": {
+      "en": "Distinctive royal blue and ivory woolen chaurang cover centered with a bold crimson Swastik and full multicolored tassel skirt.",
+      "hi": "रॉयल नीले और सफेद ऊन में लाल शुभ स्वस्तिक और सुंदर झालर वाला आकर्षक चौरंग कवर।",
+      "mr": "रॉयल निळ्या व पांढऱ्या रंगाच्या देखण्या संयोगावर लाल स्वस्तिक आणि आकर्षक झालर असलेले चौरंग कव्हर."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-royal-blue.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-royal-blue-thumb.webp",
+    "width": 880,
+    "height": 1165,
+    "thumbWidth": 540,
+    "thumbHeight": 715
+  },
+  {
+    "id": "rc-ch-005",
+    "sku": "RC-CH-005",
+    "slug": "swastik-chaurang-cover-saffron-white",
+    "pdfPage": 40,
+    "sortOrder": 39,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Chaurang",
+      "hi": "मानक चौरंग",
+      "mr": "मानक चौरंग"
+    },
+    "color": {
+      "en": "Saffron, Yellow & White",
+      "hi": "केसरिया, पीला और सफेद",
+      "mr": "केशरी, पिवळा आणि पांढरा"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Saffron & Pearl White",
+      "hi": "स्वस्तिक चौरंग कवर – केसरिया और सफेद",
+      "mr": "स्वस्तिक चौरंग कव्हर – केशरी व पांढरा"
+    },
+    "description": {
+      "en": "Auspicious saffron-and-yellow bordered chaurang cover with pure white center and crimson Swastik, finished with rich vertical woolen fringes.",
+      "hi": "केसरिया और पीले बॉर्डर के साथ शुद्ध सफेद आधार पर लाल स्वस्तिक। सभी पूजा अनुष्ठानों के लिए शुभ।",
+      "mr": "केशरी व पिवळ्या किनारीमध्ये पांढऱ्या पार्श्वभूमीवर लाल स्वस्तिक. सर्व धार्मिक विधी व पूजेसाठी शुभ आणि सुंदर."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-saffron-white.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-saffron-white-thumb.webp",
+    "width": 880,
+    "height": 1200,
+    "thumbWidth": 540,
+    "thumbHeight": 736
+  },
+  {
+    "id": "rc-ch-006",
+    "sku": "RC-CH-006",
+    "slug": "swastik-chaurang-cover-lime-green-gold",
+    "pdfPage": 41,
+    "sortOrder": 40,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Chaurang",
+      "hi": "मानक चौरंग",
+      "mr": "मानक चौरंग"
+    },
+    "color": {
+      "en": "Green, Gold & Red",
+      "hi": "हरा, सुनहरा और लाल",
+      "mr": "हिरवा, सोनेरी आणि लाल"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Pistachio Green & Gold",
+      "hi": "स्वस्तिक चौरंग कवर – पिस्ता हरा और सुनहरा",
+      "mr": "स्वस्तिक चौरंग कव्हर – हिरवा आणि सोनेरी"
+    },
+    "description": {
+      "en": "Fresh festive green border wrapping a warm golden-yellow top with a hand-tufted crimson Swastik and full layered fringe skirt.",
+      "hi": "ताजे हरे और सुनहरे पीले ऊन से सजा चौरंग कवर, मध्य में लाल शुभ स्वस्तिक और सुंदर झालर के साथ।",
+      "mr": "ताज्या हिरव्या व सोनेरी पिवळ्या लोकरीत विणलेले चौरंग कव्हर. सणसमारंभ व देवपूजेसाठी प्रसन्न व पारंपरिक."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-lime-green-gold.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-lime-green-gold-thumb.webp",
+    "width": 880,
+    "height": 1197,
+    "thumbWidth": 540,
+    "thumbHeight": 735
+  },
+  {
+    "id": "rc-ch-007",
+    "sku": "RC-CH-007",
+    "slug": "swastik-chaurang-cover-emerald-ivory",
+    "pdfPage": 42,
+    "sortOrder": 41,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Chaurang",
+      "hi": "मानक चौरंग",
+      "mr": "मानक चौरंग"
+    },
+    "color": {
+      "en": "Emerald Green, White & Red",
+      "hi": "पन्ना हरा, सफेद और लाल",
+      "mr": "हिरवा, पांढरा आणि लाल"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Emerald & Ivory",
+      "hi": "स्वस्तिक चौरंग कवर – गहरा हरा और सफेद",
+      "mr": "स्वस्तिक चौरंग कव्हर – गडद हिरवा व पांढरा"
+    },
+    "description": {
+      "en": "Crisp emerald-green border framing an ivory top panel and red Swastik, echoing classic Maharashtrian Nauvari saree colorways.",
+      "hi": "गहरे पन्ना हरे और सफेद रंग का पारंपरिक मेल। महाराष्ट्र की नौवारी साड़ी के रंगों की याद दिलाता शुभ चौरंग कवर।",
+      "mr": "हिरव्यागार किनारीवर पांढरा रंग आणि लाल स्वस्तिक—अस्सल पारंपरिक मराठमोळ्या रंगसंगतीतील चौरंग कव्हर."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-emerald-ivory.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-emerald-ivory-thumb.webp",
+    "width": 880,
+    "height": 1198,
+    "thumbWidth": 540,
+    "thumbHeight": 735
+  },
+  {
+    "id": "rc-ch-008",
+    "sku": "RC-CH-008",
+    "slug": "swastik-chaurang-cover-rani-pink",
+    "pdfPage": 43,
+    "sortOrder": 42,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Chaurang",
+      "hi": "मानक चौरंग",
+      "mr": "मानक चौरंग"
+    },
+    "color": {
+      "en": "Rani Pink & Ivory",
+      "hi": "रानी गुलाबी और सफेद",
+      "mr": "राणी गुलाबी आणि पांढरा"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Rani Pink & Ivory",
+      "hi": "स्वस्तिक चौरंग कवर – रानी गुलाबी और सफेद",
+      "mr": "स्वस्तिक चौरंग कव्हर – राणी गुलाबी व पांढरा"
+    },
+    "description": {
+      "en": "Joyful rani-pink bordered woolen chaurang cover with pure ivory panel and crimson Swastik. A bright favourite for Gauri, Haldi-Kunku, and weddings.",
+      "hi": "रानी गुलाबी और सफेद रंगों में बेहद आकर्षक। गौरी पूजन, हल्दी-कुमकुम और विवाह समारोह के लिए लोकप्रिय।",
+      "mr": "राणी गुलाबी व पांढऱ्या रंगाचे आकर्षक चौरंग कव्हर. गौरी पूजन, हळदी-कुंकू आणि लग्नकार्यासाठी महिलांची खास पसंती."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-rani-pink.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-rani-pink-thumb.webp",
+    "width": 880,
+    "height": 1273,
+    "thumbWidth": 540,
+    "thumbHeight": 781
+  },
+  {
+    "id": "rc-ch-009",
+    "sku": "RC-CH-009",
+    "slug": "swastik-chaurang-cover-crimson-gold",
+    "pdfPage": 44,
+    "sortOrder": 43,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Chaurang",
+      "hi": "मानक चौरंग",
+      "mr": "मानक चौरंग"
+    },
+    "color": {
+      "en": "Crimson, Gold & Green",
+      "hi": "लाल, सुनहरा और हरा",
+      "mr": "लाल, सोनेरी आणि हिरवा"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Crimson & Haldi Gold",
+      "hi": "स्वस्तिक चौरंग कवर – लाल और हल्दी सुनहरा",
+      "mr": "स्वस्तिक चौरंग कव्हर – लाल व हळदी पिवळा"
+    },
+    "description": {
+      "en": "Timeless bridal crimson-and-gold combination trimmed with green yarn fringes. Elevates any home altar or ceremonial chowki instantly.",
+      "hi": "पारंपरिक लाल और हल्दी सुनहरे रंग का सदाबहार मेल। हरी झालर के साथ हर पूजा चौकी की शोभा बढ़ाता है।",
+      "mr": "चिरतरुण लाल आणि हळदी-सोनेरी रंगाचा शुभ संगम. हिरव्या झालरीसह तुमच्या देवघराची शोभा वाढवणारे कव्हर."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-crimson-gold.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-crimson-gold-thumb.webp",
+    "width": 880,
+    "height": 1172,
+    "thumbWidth": 540,
+    "thumbHeight": 719
+  },
+  {
+    "id": "rc-ch-010",
+    "sku": "RC-CH-010",
+    "slug": "swastik-chaurang-cover-deep-maroon",
+    "pdfPage": 45,
+    "sortOrder": 44,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Chaurang",
+      "hi": "मानक चौरंग",
+      "mr": "मानक चौरंग"
+    },
+    "color": {
+      "en": "Deep Maroon & Cream",
+      "hi": "गहरा मरून और क्रीम",
+      "mr": "गडद महरून आणि क्रीम"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Deep Maroon & Cream",
+      "hi": "स्वस्तिक चौरंग कवर – गहरा मरून और क्रीम",
+      "mr": "स्वस्तिक चौरंग कव्हर – गडद महरून व क्रीम"
+    },
+    "description": {
+      "en": "Velvety deep maroon and warm cream chaurang cover with royal fringe detailing. Understated, stately, and richly textured in soft wool.",
+      "hi": "गहरे मरून और क्रीम रंग में शाही और सादगी भरा सुंदर चौरंग कवर। मुलायम ऊन की बारीक बुनाई के साथ।",
+      "mr": "गडद महरून व क्रीम रंगातील राजेशाही आणि सुबक चौरंग कव्हर. मऊ लोकरीची भरगच्च विणकाम शैली."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-deep-maroon.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-deep-maroon-thumb.webp",
+    "width": 880,
+    "height": 1262,
+    "thumbWidth": 540,
+    "thumbHeight": 774
+  },
+  {
+    "id": "rc-ch-011",
+    "sku": "RC-CH-011",
+    "slug": "swastik-chaurang-cover-forest-green",
+    "pdfPage": 46,
+    "sortOrder": 45,
+    "price": 450,
+    "pricePaise": 45000,
+    "unit": "single",
+    "category": "chaurang",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Standard Chaurang",
+      "hi": "मानक चौरंग",
+      "mr": "मानक चौरंग"
+    },
+    "color": {
+      "en": "Forest Green & Golden Yellow",
+      "hi": "गहरा हरा और पीला",
+      "mr": "गडद हिरवा आणि पिवळा"
+    },
+    "name": {
+      "en": "Swastik Chaurang Cover – Forest Green & Gold",
+      "hi": "स्वस्तिक चौरंग कवर – गहरा हरा और सुनहरा",
+      "mr": "स्वस्तिक चौरंग कव्हर – गडद हिरवा व सोनेरी"
+    },
+    "description": {
+      "en": "Lush forest-green woolen cover glowing with a golden-yellow center and sacred red Swastik. Beautiful alongside brass diyas and fresh mango leaves.",
+      "hi": "गहरे हरे और सुनहरे पीले रंग का मनमोहक चौरंग कवर। पीतल के दीयों और आम के पत्तों के साथ अत्यंत शुभ लगता है।",
+      "mr": "गडद हिरव्या आणि सोनेरी पिवळ्या रंगाचे देखणे चौरंग कव्हर. पितळी दिवे आणि आंब्याच्या डहाळ्यांसोबत अत्यंत खुलून दिसते."
+    },
+    "image": "/assets/images/products/swastik-chaurang-cover-forest-green.webp",
+    "thumb": "/assets/images/products/swastik-chaurang-cover-forest-green-thumb.webp",
+    "width": 880,
+    "height": 1172,
+    "thumbWidth": 540,
+    "thumbHeight": 719
+  },
+  {
+    "id": "rc-pu-004",
+    "sku": "RC-PU-004",
+    "slug": "u-shape-chaurang-rangoli-yellow-green",
+    "pdfPage": 47,
+    "sortOrder": 46,
+    "price": 950,
+    "pricePaise": 95000,
+    "unit": "single",
+    "category": "puja-decor",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Large U-Shape Surround",
+      "hi": "बड़ा U-आकार घेरा",
+      "mr": "मोठी U-आकाराची रांगोळी"
+    },
+    "color": {
+      "en": "Yellow, Red & Leaf Green",
+      "hi": "पीला, लाल और पत्ता हरा",
+      "mr": "पिवळा, लाल आणि हिरवा"
+    },
+    "name": {
+      "en": "U-Shape Chaurang Surround – Yellow & Green Leaf",
+      "hi": "U-आकार चौरंग घेरा – पीला और हरी पत्ती",
+      "mr": "U-आकाराची चौरंग रांगोळी – पिवळा व हिरवा"
+    },
+    "description": {
+      "en": "Auspicious U-shaped woolen surround rangoli finished with vibrant green leaf tips along red-gold radiating petals and a central Swastik emblem.",
+      "hi": "लाल-सुनहरी पंखुड़ियों के सिरों पर हरी पत्तियों और शुभ स्वस्तिक के साथ सजी भव्य U-आकार चौरंग रंगोली।",
+      "mr": "लाल-सोनेरी पाकळ्यांवर हिरव्या पानांची किनार आणि शुभ स्वस्तिक असलेली U-आकाराची देखणी चौरंग रांगोळी."
+    },
+    "image": "/assets/images/products/u-shape-chaurang-rangoli-yellow-green.webp",
+    "thumb": "/assets/images/products/u-shape-chaurang-rangoli-yellow-green-thumb.webp",
+    "width": 880,
+    "height": 1126,
+    "thumbWidth": 540,
+    "thumbHeight": 691
+  },
+  {
+    "id": "rc-pu-005",
+    "sku": "RC-PU-005",
+    "slug": "complete-chaurang-u-shape-combo",
+    "pdfPage": 48,
+    "sortOrder": 47,
+    "price": 1400,
+    "pricePaise": 140000,
+    "unit": "set",
+    "category": "puja-decor",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": true,
+    "badge": "bestseller",
+    "size": {
+      "en": "2-Piece Full Combo Set",
+      "hi": "2-पीस पूरा कॉम्बो सेट",
+      "mr": "2-पीस संपूर्ण कॉम्बो सेट"
+    },
+    "color": {
+      "en": "Yellow, Red, White & Orange",
+      "hi": "पीला, लाल, सफेद और नारंगी",
+      "mr": "पिवळा, लाल, पांढरा आणि नारिंगी"
+    },
+    "name": {
+      "en": "Complete Chaurang Cover + U-Shape Combo Set",
+      "hi": "संपूर्ण चौरंग कवर + U-आकार रंगोली कॉम्बो",
+      "mr": "संपूर्ण चौरंग कव्हर + U-आकार रांगोळी कॉम्बो"
+    },
+    "description": {
+      "en": "Our flagship puja centerpiece set! Includes BOTH the matching Swastik Chaurang Cover and the U-Shape Flame Surround Rangoli—ready for Ganeshotsav, Satyanarayan, and Diwali. Ships FREE!",
+      "hi": "हमारा सबसे भव्य पूजा सेट! इसमें स्वस्तिक चौरंग कवर और U-आकार घेरा रंगोली दोनों शामिल हैं। गणेशोत्सव और दिवाली के लिए तैयार—मुफ्त डिलीवरी!",
+      "mr": "आमचा सर्वोत्तम पूजा कॉम्बो सेट! यामध्ये मॅचिंग स्वस्तिक चौरंग कव्हर आणि U-आकाराची रांगोळी दोन्ही समाविष्ट आहेत—संपूर्ण भारतात मोफत डिलिव्हरी!"
+    },
+    "image": "/assets/images/products/complete-chaurang-u-shape-combo.webp",
+    "thumb": "/assets/images/products/complete-chaurang-u-shape-combo-thumb.webp",
+    "width": 880,
+    "height": 1218,
+    "thumbWidth": 540,
+    "thumbHeight": 748
+  },
+  {
+    "id": "rc-gc-003",
+    "sku": "RC-GC-003",
+    "slug": "royal-multicolor-mandala-4ft",
+    "pdfPage": 49,
+    "sortOrder": 48,
+    "price": 2000,
+    "pricePaise": 200000,
+    "unit": "single",
+    "category": "grand-centerpiece",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "gift"
+    ],
+    "defaultStock": 1,
+    "featured": true,
+    "badge": "artisan",
+    "size": {
+      "en": "4 Feet Diameter",
+      "hi": "4 फीट व्यास",
+      "mr": "4 फूट व्यास"
+    },
+    "color": {
+      "en": "Royal Multicolor",
+      "hi": "शाही बहुरंगी",
+      "mr": "शाही बहुरंगी"
+    },
+    "name": {
+      "en": "Royal 4-Foot Grand Multicolor Mandala",
+      "hi": "शाही 4-फीट भव्य बहुरंगी मंडला",
+      "mr": "शाही 4 फूट भव्य बहुरंगी मंडला रांगोळी"
+    },
+    "description": {
+      "en": "Our signature masterpiece spanning a full 4 feet! Radiant sun core framed by concentric teal, emerald, royal blue, and ruby-crimson wool petals. Handcrafted in Nashik with FREE Pan-India delivery.",
+      "hi": "हमारी सबसे बड़ी 4 फीट की शानदार कृति! चमकीले सूर्य केंद्र के चारों ओर नीले, हरे और गहरे लाल ऊनी फूलों की भव्य परतें। मुफ्त डिलीवरी!",
+      "mr": "आमची सर्वात भव्य 4 फुटांची विशेष कलाकृती! तेजस्वी सूर्य मध्यभागाभोवती निळा, हिरवा आणि लाल लोकरी पाकळ्यांची अद्भुत गुंफण. मोफत डिलिव्हरीसह!"
+    },
+    "image": "/assets/images/products/royal-multicolor-mandala-4ft.webp",
+    "thumb": "/assets/images/products/royal-multicolor-mandala-4ft-thumb.webp",
+    "width": 880,
+    "height": 1332,
+    "thumbWidth": 540,
+    "thumbHeight": 818
+  },
+  {
+    "id": "rc-pu-006",
+    "sku": "RC-PU-006",
+    "slug": "triple-lotus-wall-hanging-toran",
+    "pdfPage": 50,
+    "sortOrder": 49,
+    "price": 350,
+    "pricePaise": 35000,
+    "unit": "single",
+    "category": "puja-decor",
+    "occasions": [
+      "diwali",
+      "welcome",
+      "gift"
+    ],
+    "defaultStock": 3,
+    "featured": false,
+    "badge": null,
+    "size": {
+      "en": "Vertical Wall Hanging",
+      "hi": "वर्टिकल वॉल हैंगिंग",
+      "mr": "उभे वॉल हँगिंग"
+    },
+    "color": {
+      "en": "Cream, Pink, Yellow & Maroon",
+      "hi": "क्रीम, गुलाबी, पीला और मरून",
+      "mr": "क्रीम, गुलाबी, पिवळा आणि महरून"
+    },
+    "name": {
+      "en": "Triple Lotus Wall Hanging Toran with Tassels",
+      "hi": "तीन कमल वॉल हैंगिंग तोरण (झालर सहित)",
+      "mr": "तीन कमळांचे वॉल हँगिंग तोरण"
+    },
+    "description": {
+      "en": "Handwoven vertical wall tapestry showcasing two pink lotuses and a sunlit yellow lotus framed in diamond lattice borders with festive maroon tassels. Hang beside doors or temple walls.",
+      "hi": "दो गुलाबी और एक पीले कमल व सुंदर झालरों से सजा हस्तनिर्मित वॉल हैंगिंग। मुख्य दरवाजे या मंदिर की दीवार के पास लटकाने के लिए सुंदर।",
+      "mr": "दोन गुलाबी आणि एक पिवळ्या कमळासह विणलेले सुंदर वॉल हँगिंग तोरण. दरवाजाशेजारी किंवा देवघराच्या भिंतीवर अत्यंत खुलून दिसते."
+    },
+    "image": "/assets/images/products/triple-lotus-wall-hanging-toran.webp",
+    "thumb": "/assets/images/products/triple-lotus-wall-hanging-toran-thumb.webp",
+    "width": 800,
+    "height": 1992,
+    "thumbWidth": 540,
+    "thumbHeight": 1345
+  },
+  {
+    "id": "rc-gc-004",
+    "sku": "RC-GC-004",
+    "slug": "shree-swami-samarth-devotional-mat",
+    "pdfPage": 51,
+    "sortOrder": 50,
+    "price": 350,
+    "pricePaise": 35000,
+    "unit": "single",
+    "category": "grand-centerpiece",
+    "occasions": [
+      "puja",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": true,
+    "badge": "artisan",
+    "size": {
+      "en": "Rectangular Devotional Mat",
+      "hi": "आयताकार भक्ति मैट",
+      "mr": "आयताकृती भक्ती मॅट"
+    },
+    "color": {
+      "en": "Black, Saffron Gold & Red",
+      "hi": "काला, केसरिया और लाल",
+      "mr": "काळा, केशरी आणि लाल"
+    },
+    "name": {
+      "en": "Shree Swami Samarth Devotional Mat",
+      "hi": "श्री स्वामी समर्थ भक्ति ऊनी मैट",
+      "mr": "श्री स्वामी समर्थ भक्ती लोकरी मॅट"
+    },
+    "description": {
+      "en": "Sacred calligraphic “स्वामी” woolen devotional tapestry in glowing saffron-gold and silhouette motif against jet-black yarn with a fine crimson border. A deeply meaningful gift for devotees.",
+      "hi": "काले ऊन और लाल बॉर्डर पर सुनहरे केसरिया रंग में “स्वामी” की पावन आकृति। स्वामी समर्थ भक्तों के लिए अत्यंत भावपूर्ण और शुभ उपहार।",
+      "mr": "काळ्या लोकरीवर लाल किनारीत तेजस्वी केशरी रंगातील “स्वामी” नावाची पावन कलाकृती. श्री स्वामी समर्थ भक्तांच्या देवघरासाठी व भेटीसाठी अप्रतिम."
+    },
+    "image": "/assets/images/products/shree-swami-samarth-devotional-mat.webp",
+    "thumb": "/assets/images/products/shree-swami-samarth-devotional-mat-thumb.webp",
+    "width": 880,
+    "height": 1450,
+    "thumbWidth": 540,
+    "thumbHeight": 890
+  },
+  {
+    "id": "rc-fl-016",
+    "sku": "RC-FL-016",
+    "slug": "pink-lotus-sunrise-arc-rangoli",
+    "pdfPage": 52,
+    "sortOrder": 51,
+    "price": 400,
+    "pricePaise": 40000,
+    "unit": "single",
+    "category": "floral",
+    "occasions": [
+      "puja",
+      "diwali",
+      "gift"
+    ],
+    "defaultStock": 2,
+    "featured": true,
+    "badge": "popular",
+    "size": {
+      "en": "Large Single Centerpiece",
+      "hi": "बड़ा एकल सेंटरपीस",
+      "mr": "मोठा सिंगल सेंटरपीस"
+    },
+    "color": {
+      "en": "Rani Pink, Ivory, Gold & Green",
+      "hi": "रानी गुलाबी, सफेद, सुनहरा और हरा",
+      "mr": "राणी गुलाबी, पांढरा, सोनेरी आणि हिरवा"
+    },
+    "name": {
+      "en": "Pink Lotus & Sunrise Arc Rangoli",
+      "hi": "गुलाबी कमल और सूर्योदय आर्क रंगोली",
+      "mr": "गुलाबी कमळ आणि सूर्योदय लोकरी रांगोळी"
+    },
+    "description": {
+      "en": "Poetic large-format woolen rangoli depicting a layered pink lotus blooming before a golden-orange rising sun and haloed lotus petals. Gorgeous under a brass idol or entryway console.",
+      "hi": "उगते सुनहरे सूर्य और आभामंडल के आगे खिलते गुलाबी कमल की मनमोहक बड़ी रंगोली। मूर्ति या प्रवेश द्वार के नीचे रखने के लिए श्रेष्ठ।",
+      "mr": "उगवत्या सोनेरी सूर्यासमोर उमललेल्या सुंदर गुलाबी कमळाची मोठी लोकरी रांगोळी. देवमूर्तीसमोर किंवा मुख्य दारात ठेवण्यासाठी सर्वोत्तम."
+    },
+    "image": "/assets/images/products/pink-lotus-sunrise-arc-rangoli.webp",
+    "thumb": "/assets/images/products/pink-lotus-sunrise-arc-rangoli-thumb.webp",
+    "width": 880,
+    "height": 1186,
+    "thumbWidth": 540,
+    "thumbHeight": 728
+  }
+]

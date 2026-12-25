@@ -1,0 +1,18 @@
+{
+  "name": "rupraj-collection",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rupraj Collection — Handmade Woolen Rangoli E-Commerce Storefront (Cloudflare Pages + D1 + Razorpay)",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "seed:sql": "node scripts/generate-seed.mjs",
+    "dev": "npm run build && npx wrangler pages dev dist --port 8788",
+    "db:init:local": "npm run seed:sql && npx wrangler d1 execute rupraj-collection-db --local --file=./migrations/0001_init.sql && npx wrangler d1 execute rupraj-collection-db --local --file=./migrations/0002_seed_products.sql",
+    "db:init:remote": "npm run seed:sql && npx wrangler d1 execute rupraj-collection-db --remote --file=./migrations/0001_init.sql && npx wrangler d1 execute rupraj-collection-db --remote --file=./migrations/0002_seed_products.sql",
+    "verify": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

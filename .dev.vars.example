@@ -1,0 +1,17 @@
+# Copy this file to .dev.vars for local testing with `npm run dev`
+# NEVER commit .dev.vars or real live keys to GitHub!
+
+# Razorpay Keys (use Test keys rzp_test_... first!)
+RAZORPAY_KEY_ID=rzp_test_xxxxxxxxxxxxxx
+RAZORPAY_KEY_SECRET=your_razorpay_test_secret_here
+RAZORPAY_WEBHOOK_SECRET=your_webhook_secret_here
+
+# Secret password for /admin stock & order dashboard (pick a strong random string!)
+ADMIN_TOKEN=change-this-to-a-strong-random-password
+
+# Secret used to sign invoice access URLs (pick any long random string!)
+INVOICE_SIGNING_SECRET=change-this-to-another-long-random-secret
+
+# Optional: Free Resend.com API key to auto-email invoices on payment
+# RESEND_API_KEY=re_xxxxxxxxxxxxx
+# RESEND_FROM=Rupraj Collection <orders@ruprajcollection.in>
