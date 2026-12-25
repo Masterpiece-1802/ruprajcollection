@@ -8,11 +8,11 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "rupraj-collection-db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "8645624a-49a6-4973-97cb-897458acf24c"
 migrations_dir = "migrations"
 
 [vars]
-SITE_URL = "https://ruprajcollection.in"
+SITE_URL = "https://ruprajcollection.pages.dev"
 STORE_NAME = "Rupraj Collection"
 STORE_EMAIL = "ruprajtech@gmail.com"
 STORE_PHONE = "+91 9403164798"

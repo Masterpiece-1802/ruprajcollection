@@ -1,6 +1,6 @@
 # Rupraj Collection — Handmade Woolen Rangoli Store
 
-Production-ready, **free-to-host** e-commerce storefront for **ruprajcollection.in** built with:
+Production-ready, **free-to-host** e-commerce storefront for **ruprajcollection.pages.dev** built with:
 - **Frontend:** Static HTML + Boutique CSS + Zero-Dependency JS (instant **EN / हिन्दी / मराठी** language toggle, full SEO, JSON-LD `Product`, `BreadcrumbList`, `FAQPage`, `Store`, and `WebSite` schemas, `sitemap.xml`, `robots.txt`).
 - **Hosting & CDN:** **Cloudflare Pages** (Free tier — unlimited bandwidth, global CDN, free SSL).
 - **Backend API:** **Cloudflare Pages Functions** (`/functions/api/*` — Free tier: 100k requests/day).
@@ -103,14 +103,11 @@ Production-ready, **free-to-host** e-commerce storefront for **ruprajcollection.
 
 ---
 
-### Step 5: Connect Your GoDaddy Domain (`ruprajcollection.in`)
-1. In Cloudflare Pages project → **Custom domains** → **Set up a custom domain**.
-2. Enter **`ruprajcollection.in`** (and optionally **`www.ruprajcollection.in`**).
-3. **Easiest & recommended method:** Move DNS to Cloudflare (free):
-   - In Cloudflare Home → **Add a domain** → `ruprajcollection.in` → Free plan.
-   - Cloudflare gives you **2 nameservers** (e.g. `xxx.ns.cloudflare.com`).
-   - Open **GoDaddy** → My Products → `ruprajcollection.in` → **DNS** → **Nameservers** → **Change Nameservers** → paste the 2 Cloudflare nameservers → Save.
-   - Once Active (usually 15–60 min), Cloudflare auto-enables free HTTPS/SSL!
+### Step 5: Verify Live URL (`https://ruprajcollection.pages.dev`)
+Your site is live immediately on Cloudflare's free SSL subdomain: **`https://ruprajcollection.pages.dev`**.
+> **Note:** Do **not** enable GitHub Pages—GitHub Pages cannot run Cloudflare Pages Functions (`/api/*`) or D1. Cloudflare Pages automatically rebuilds whenever you push to `main`!
+
+*(Optional later:)* If you ever decide to attach a custom GoDaddy domain (`ruprajcollection.in`), add it in Cloudflare Pages → **Custom domains** and point your GoDaddy nameservers to Cloudflare.
 
 ---
 
@@ -125,7 +122,7 @@ All required pages for Razorpay website verification are already live and linked
 
 After Razorpay approves live mode:
 1. In Razorpay Dashboard → **Settings** → **Webhooks** → **Add New Webhook**:
-   - **URL:** `https://ruprajcollection.in/api/razorpay-webhook`
+   - **URL:** `https://ruprajcollection.pages.dev/api/razorpay-webhook`
    - **Secret:** same value as `RAZORPAY_WEBHOOK_SECRET` in Cloudflare
    - **Events:** `payment.captured`, `order.paid`, `payment.failed`
 2. Replace `RAZORPAY_KEY_ID` and `RAZORPAY_KEY_SECRET` in Cloudflare with your **Live** keys, then trigger a redeploy.
@@ -133,7 +130,7 @@ After Razorpay approves live mode:
 ---
 
 ### Step 7: Managing Stock, Prices & Orders (`/admin/`)
-1. Visit **`https://ruprajcollection.in/admin/`**.
+1. Visit **`https://ruprajcollection.pages.dev/admin/`**.
 2. Sign in with your `ADMIN_TOKEN` password.
 3. Update stock count (or price / active toggle) for any of the 51 designs and click **Save** (or **Save All Modified Rows**). Changes appear immediately on the storefront AND are strictly enforced during checkout!
 4. Check paid orders, open/print PDF **Invoices**, update fulfillment status (`confirmed → crafting → packed → shipped → delivered`), enter courier tracking notes, click **WhatsApp ↗** to message customers in one click, or **Export Orders CSV**.

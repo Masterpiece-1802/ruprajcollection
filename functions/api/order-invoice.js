@@ -37,7 +37,7 @@ export async function onRequestGet({ request, env }) {
         phone: '+91 9403164798',
         email: env.STORE_EMAIL || 'ruprajtech@gmail.com',
         address: 'Aakar Elite, Near Ved Mandir, Tidke Colony, Nashik - 422002, Maharashtra, India',
-        website: env.SITE_URL || 'https://ruprajcollection.in',
+        website: env.SITE_URL || 'https://ruprajcollection.pages.dev',
       },
     });
   } catch (err) {

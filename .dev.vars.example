@@ -14,4 +14,4 @@ INVOICE_SIGNING_SECRET=change-this-to-another-long-random-secret
 
 # Optional: Free Resend.com API key to auto-email invoices on payment
 # RESEND_API_KEY=re_xxxxxxxxxxxxx
-# RESEND_FROM=Rupraj Collection <orders@ruprajcollection.in>
+# RESEND_FROM=Rupraj Collection <orders@ruprajcollection.pages.dev>

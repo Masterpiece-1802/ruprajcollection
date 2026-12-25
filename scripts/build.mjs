@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const PUBLIC = path.join(ROOT, 'public');
-const SITE_URL = 'https://ruprajcollection.in';
+const SITE_URL = 'https://ruprajcollection.pages.dev';
 const PHONE = '+91 9403164798';
 const WA_NUMBER = '919403164798';
 const EMAIL = 'ruprajtech@gmail.com';
@@ -284,7 +284,7 @@ function renderLayout({
         <div>
           <h2 class="footer-brand" data-i18n="meta.siteName">Rupraj Collection</h2>
           <p class="footer-about" data-i18n="footer.about">${esc(i18n.en['footer.about'])}</p>
-          <a href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Namaste Rupali! I would like to inquire about woolen rangolis from ruprajcollection.in.')}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+          <a href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Namaste Rupali! I would like to inquire about woolen rangolis from ruprajcollection.pages.dev.')}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
             ${ICONS.wa} <span>${PHONE}</span>
           </a>
         </div>
@@ -422,6 +422,37 @@ writeFile(
 // =========================================================================
 // 1. HOME PAGE (/)
 // =========================================================================
+function signatureCardHtml(p) {
+  const stockText = p.defaultStock <= 2 ? `Only ${p.defaultStock} left` : `${p.defaultStock} in stock`;
+  const stockCls = p.defaultStock <= 2 ? 'badge-stock-low' : 'badge-stock-ok';
+  return `<article class="signature-card" data-product-id="${esc(p.id)}">
+    <div class="signature-media">
+      <a href="/product/${esc(p.slug)}/" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;">
+        <img src="${esc(p.image)}" srcset="${esc(p.thumb)} 540w, ${esc(p.image)} 900w" sizes="(max-width:780px) 92vw, 380px" width="${p.width}" height="${p.height}" alt="${esc(p.name.en)}" loading="lazy" decoding="async">
+      </a>
+      <div class="badge-stack">
+        <span class="badge badge-artisan" data-i18n="badge.artisan">${esc(i18n.en['badge.artisan'])}</span>
+        <span data-stock-for="${esc(p.id)}"><span class="badge ${stockCls}">${stockText}</span></span>
+      </div>
+    </div>
+    <div class="signature-body">
+      <h3 class="signature-title"><a href="/product/${esc(p.slug)}/" data-en="${esc(p.name.en)}" data-hi="${esc(p.name.hi)}" data-mr="${esc(p.name.mr)}">${esc(p.name.en)}</a></h3>
+      <p class="signature-desc" data-en="${esc(p.description.en)}" data-hi="${esc(p.description.hi)}" data-mr="${esc(p.description.mr)}">${esc(p.description.en)}</p>
+      <div class="signature-price-row">
+        <div>
+          <span class="product-price" style="font-size:1.38rem;" data-price-for="${esc(p.id)}">${formatINR(p.price)}</span>
+          <span class="product-unit">/ <span data-i18n="card.${esc(p.unit)}">${esc(i18n.en[`card.${p.unit}`])}</span></span>
+        </div>
+        <span class="pdp-free-ship" data-i18n="cart.free">FREE Delivery</span>
+      </div>
+      <div class="signature-actions">
+        <button type="button" class="btn btn-primary" data-add-cart="${esc(p.id)}" data-i18n="card.addToCart">Add to Cart</button>
+        <a href="/product/${esc(p.slug)}/" class="btn btn-outline" data-i18n="card.viewDetails">View Details</a>
+      </div>
+    </div>
+  </article>`;
+}
+
 const featured = products.filter((p) => p.featured).slice(0, 12);
 const bySlug = (slug) => products.find((p) => p.slug === slug);
 const p49 = bySlug('royal-multicolor-mandala-4ft');
@@ -432,35 +463,35 @@ const homeBody = `
 <section class="hero">
   ${mandalaSvg('hero-mandala-bg')}
   ${mandalaSvg('hero-mandala-bg-left')}
-  <div class="container hero-grid">
-    <div>
-      <div class="hero-eyebrow" data-i18n="hero.eyebrow">${esc(i18n.en['hero.eyebrow'])}</div>
-      <h1 class="hero-title" data-i18n="hero.title">${esc(i18n.en['hero.title'])}</h1>
-      <p class="hero-subtitle" data-i18n="hero.subtitle">${esc(i18n.en['hero.subtitle'])}</p>
-      <div class="hero-cta-row">
-        <a href="/shop/" class="btn btn-gold btn-lg" data-i18n="hero.ctaPrimary">${esc(i18n.en['hero.ctaPrimary'])}</a>
-        <a href="/shop/?category=chaurang" class="btn btn-light btn-lg" data-i18n="hero.ctaSecondary">${esc(i18n.en['hero.ctaSecondary'])}</a>
+  <div class="container hero-compact">
+    <div class="hero-eyebrow" data-i18n="hero.eyebrow">${esc(i18n.en['hero.eyebrow'])}</div>
+    <h1 class="hero-title" data-i18n="hero.title">${esc(i18n.en['hero.title'])}</h1>
+    <p class="hero-subtitle" data-i18n="hero.subtitle">${esc(i18n.en['hero.subtitle'])}</p>
+    <div class="hero-cta-row">
+      <a href="/shop/" class="btn btn-gold btn-lg" data-i18n="hero.ctaPrimary">${esc(i18n.en['hero.ctaPrimary'])}</a>
+      <a href="/shop/?category=chaurang" class="btn btn-light btn-lg" data-i18n="hero.ctaSecondary">${esc(i18n.en['hero.ctaSecondary'])}</a>
+    </div>
+    <div class="hero-pills">
+      <span class="hero-pill">${ICONS.check} <span data-i18n="hero.pill1">Washable & Reusable</span></span>
+      <span class="hero-pill">${ICONS.check} <span data-i18n="hero.pill2">Free Delivery ₹999+</span></span>
+      <span class="hero-pill">${ICONS.check} <span data-i18n="hero.pill3">15–20 Days Delivery</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tight" style="padding-top:42px;">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:26px;">
+      <div>
+        <div class="eyebrow" data-i18n="sec.featured.eyebrow">Signature Pieces</div>
+        <h2 class="section-title" data-i18n="sec.featured.title">Most Loved by Families</h2>
+        <p class="section-sub" data-i18n="sec.featured.sub">${esc(i18n.en['sec.featured.sub'])}</p>
       </div>
-      <div class="hero-pills">
-        <span class="hero-pill">${ICONS.check} <span data-i18n="hero.pill1">Washable & Reusable</span></span>
-        <span class="hero-pill">${ICONS.check} <span data-i18n="hero.pill2">Free Delivery ₹999+</span></span>
-        <span class="hero-pill">${ICONS.check} <span data-i18n="hero.pill3">15–20 Days Delivery</span></span>
-      </div>
+      <a href="/shop/" class="btn btn-primary" data-i18n="sec.featured.viewAll">View Full Collection</a>
     </div>
 
-    <div class="hero-visual">
-      <a href="/product/${p49.slug}/" class="hero-card main">
-        <img src="${p49.image}" alt="${esc(p49.name.en)}" width="${p49.width}" height="${p49.height}" fetchpriority="high">
-        <div class="hero-card-label"><span data-i18n="hero.card1Title">4-Ft Grand Mandala</span><span class="price">${formatINR(p49.price)}</span></div>
-      </a>
-      <a href="/product/${p48.slug}/" class="hero-card">
-        <img src="${p48.thumb}" alt="${esc(p48.name.en)}" width="${p48.thumbWidth}" height="${p48.thumbHeight}">
-        <div class="hero-card-label"><span data-i18n="hero.card2Title">Chaurang Combo Set</span><span class="price">${formatINR(p48.price)}</span></div>
-      </a>
-      <a href="/product/${p21.slug}/" class="hero-card">
-        <img src="${p21.thumb}" alt="${esc(p21.name.en)}" width="${p21.thumbWidth}" height="${p21.thumbHeight}">
-        <div class="hero-card-label"><span data-i18n="hero.card3Title">Peacock Suswagatam</span><span class="price">${formatINR(p21.price)}</span></div>
-      </a>
+    <div class="product-grid">
+      ${featured.map(productCardHtml).join('')}
     </div>
   </div>
 </section>
@@ -471,6 +502,19 @@ const homeBody = `
     <div class="trust-card"><div class="trust-icon">${ICONS.sparkle}</div><div><h3 data-i18n="trust.reusable.title">Zero Mess, Reusable</h3><p data-i18n="trust.reusable.desc">${esc(i18n.en['trust.reusable.desc'])}</p></div></div>
     <div class="trust-card"><div class="trust-icon">${ICONS.heart}</div><div><h3 data-i18n="trust.handmade.title">100% Handmade</h3><p data-i18n="trust.handmade.desc">${esc(i18n.en['trust.handmade.desc'])}</p></div></div>
     <div class="trust-card"><div class="trust-icon">${ICONS.truck}</div><div><h3 data-i18n="trust.shipping.title">Pan-India Safe Packing</h3><p data-i18n="trust.shipping.desc">${esc(i18n.en['trust.shipping.desc'])}</p></div></div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-head-center">
+      <div class="eyebrow" data-i18n="sec.signature.eyebrow">${esc(i18n.en['sec.signature.eyebrow'])}</div>
+      <h2 class="section-title" data-i18n="sec.signature.title">${esc(i18n.en['sec.signature.title'])}</h2>
+      <p class="section-sub" data-i18n="sec.signature.sub">${esc(i18n.en['sec.signature.sub'])}</p>
+    </div>
+    <div class="signature-grid">
+      ${[p49, p48, p21].map(signatureCardHtml).join('')}
+    </div>
   </div>
 </section>
 
@@ -499,23 +543,6 @@ const homeBody = `
         <h3 style="font-family:var(--font-display);font-size:1.35rem;margin:0 0 6px;color:var(--gold-bright);" data-i18n="cat.all">All Designs</h3>
         <span style="font-size:0.9rem;color:#f0dfd1;">51 handmade pieces →</span>
       </a>
-    </div>
-  </div>
-</section>
-
-<section class="section section-soft">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="eyebrow" data-i18n="sec.featured.eyebrow">Signature Pieces</div>
-        <h2 class="section-title" data-i18n="sec.featured.title">Most Loved by Families</h2>
-        <p class="section-sub" data-i18n="sec.featured.sub">${esc(i18n.en['sec.featured.sub'])}</p>
-      </div>
-      <a href="/shop/" class="btn btn-primary" data-i18n="sec.featured.viewAll">View Full Collection</a>
-    </div>
-
-    <div class="product-grid">
-      ${featured.map(productCardHtml).join('')}
     </div>
   </div>
 </section>
@@ -1157,13 +1184,13 @@ writeFile(
   'privacy-policy/index.html',
   renderLayout({
     title: 'Privacy Policy | Rupraj Collection',
-    description: 'How Rupraj Collection collects, protects, and uses customer information when placing orders through ruprajcollection.in.',
+    description: 'How Rupraj Collection collects, protects, and uses customer information when placing orders through ruprajcollection.pages.dev.',
     canonicalPath: '/privacy-policy/',
     bodyHtml: `
     <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a> › <span>Privacy Policy</span></nav><h1 class="page-title" data-i18n="footer.privacy">Privacy Policy</h1></div></section>
     <section class="section-tight"><div class="container"><div class="prose-card">
-      <div class="prose-meta">Effective Date: 25 December 2026 • Domain: ruprajcollection.in</div>
-      <p>Rupraj Collection (“we”, “our”, “us”), operated by <strong>Rupali Raju Shirsath</strong> in Nashik, Maharashtra, respects your privacy. This Privacy Policy explains how we collect, use, and protect personal information when you visit <strong>https://ruprajcollection.in</strong> or place an order.</p>
+      <div class="prose-meta">Effective Date: 25 December 2026 • Domain: ruprajcollection.pages.dev</div>
+      <p>Rupraj Collection (“we”, “our”, “us”), operated by <strong>Rupali Raju Shirsath</strong> in Nashik, Maharashtra, respects your privacy. This Privacy Policy explains how we collect, use, and protect personal information when you visit <strong>https://ruprajcollection.pages.dev</strong> or place an order.</p>
       <h2>1. Information We Collect</h2>
       <ul>
         <li><strong>Order & Delivery Details:</strong> Name, email address, phone number, shipping address, city, state, PIN code, and optional gift notes.</li>
@@ -1198,7 +1225,7 @@ writeFile(
     <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a> › <span>Terms & Conditions</span></nav><h1 class="page-title" data-i18n="footer.terms">Terms & Conditions</h1></div></section>
     <section class="section-tight"><div class="container"><div class="prose-card">
       <div class="prose-meta">Effective Date: 25 December 2026 • Applicable across India</div>
-      <p>By accessing or purchasing from <strong>https://ruprajcollection.in</strong> (owned and operated by <strong>Rupali Raju Shirsath, Rupraj Collection, Nashik</strong>), you agree to the following Terms & Conditions.</p>
+      <p>By accessing or purchasing from <strong>https://ruprajcollection.pages.dev</strong> (owned and operated by <strong>Rupali Raju Shirsath, Rupraj Collection, Nashik</strong>), you agree to the following Terms & Conditions.</p>
       <h2>1. Handmade Product Nature</h2>
       <p>All woolen rangolis are handcrafted in small batches. Minor variations in yarn shade, petal alignment, thickness, or dimensions (±0.5 inch) are inherent qualities of handmade craftsmanship and are not considered defects. Display props shown in photographs (such as steel plates/thalis, diyas, or idols) are not included unless explicitly stated in the product title.</p>
       <h2>2. Pricing, Taxes & Server Verification</h2>

@@ -275,9 +275,9 @@ function escapeHtml(str) {
 
 export async function sendInvoiceEmailIfConfigured(env, order, items, invoiceToken) {
   if (!env?.RESEND_API_KEY || !order?.customer_email) return;
-  const siteUrl = (env.SITE_URL || 'https://ruprajcollection.in').replace(/\/$/, '');
+  const siteUrl = (env.SITE_URL || 'https://ruprajcollection.pages.dev').replace(/\/$/, '');
   const invoiceUrl = `${siteUrl}/invoice/?order=${encodeURIComponent(order.order_id)}&token=${encodeURIComponent(invoiceToken)}`;
-  const from = env.RESEND_FROM || 'Rupraj Collection <orders@ruprajcollection.in>';
+  const from = env.RESEND_FROM || 'Rupraj Collection <orders@ruprajcollection.pages.dev>';
   const rowsHtml = items
     .map(
       (it) =>
