@@ -12,6 +12,8 @@
   let orders = [];
   let inquiries = [];
   let activeTab = 'inventory';
+  let prodSearchQuery = '';
+  const pendingEdits = new Map(); // preserves unsaved stock/price edits while searching/filtering
 
   async function api(path, options = {}) {
     const res = await fetch(path, {
@@ -122,15 +124,73 @@
     if (!content) return;
 
     if (activeTab === 'inventory') {
-      const searchQ = (document.getElementById('admin-prod-search')?.value || '').toLowerCase();
-      const filtered = products.filter((p) => {
-        if (!searchQ) return true;
-        return `${p.name_en} ${p.sku} ${p.category}`.toLowerCase().includes(searchQ);
-      });
+      const renderInventoryRows = () => {
+        const tbody = document.getElementById('admin-inv-tbody');
+        if (!tbody) return;
+        const q = prodSearchQuery.trim().toLowerCase();
+        const filtered = products.filter((p) => {
+          if (!q) return true;
+          return `${p.name_en} ${p.sku} ${p.category}`.toLowerCase().includes(q);
+        });
+        tbody.innerHTML = filtered
+          .map((p) => {
+            const draft = pendingEdits.get(p.id) || {};
+            const priceVal = draft.price_rupees !== undefined ? draft.price_rupees : Math.round(p.price_paise / 100);
+            const stockVal = draft.stock !== undefined ? draft.stock : p.stock;
+            const activeVal = draft.is_active !== undefined ? draft.is_active : Boolean(p.is_active);
+            const stockNum = stockVal === '' ? NaN : Number(stockVal);
+            return `
+              <tr data-prod-row="${esc(p.id)}">
+                <td>
+                  <div style="display:flex;align-items:center;gap:10px;">
+                    <img src="${esc(p.image_path)}" alt="${esc(p.name_en)}" style="width:44px;height:48px;object-fit:contain;background:var(--bg-soft);border-radius:6px;padding:2px;">
+                    <div>
+                      <div style="font-weight:700;">${esc(p.name_en)}</div>
+                      <div style="font-size:0.75rem;color:var(--ink-light);">${esc(p.size_label)} • ${esc(p.unit)}</div>
+                    </div>
+                  </div>
+                </td>
+                <td><div style="font-weight:600;">${esc(p.sku)}</div><div style="font-size:0.75rem;color:var(--ink-light);">${esc(p.category)}</div></td>
+                <td><input type="number" min="1" step="1" class="price-input" data-price-input="${esc(p.id)}" value="${esc(priceVal)}"></td>
+                <td>
+                  <div style="display:flex;align-items:center;gap:6px;">
+                    <input type="number" min="0" max="9999" step="1" class="stock-input" data-stock-input="${esc(p.id)}" value="${esc(stockVal)}">
+                    ${stockNum === 0 ? '<span class="status-chip status-failed">Out</span>' : stockNum > 0 && stockNum <= 2 ? '<span class="status-chip status-pending">Low</span>' : ''}
+                  </div>
+                </td>
+                <td><input type="checkbox" data-active-input="${esc(p.id)}" ${activeVal ? 'checked' : ''} style="width:18px;height:18px;accent-color:var(--maroon);"></td>
+                <td><button type="button" class="btn btn-primary btn-sm" data-save-prod="${esc(p.id)}">Save</button></td>
+              </tr>`;
+          })
+          .join('');
+        if (filtered.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;padding:28px;color:var(--ink-muted);">No designs match "${esc(prodSearchQuery)}".</td></tr>`;
+        }
+        tbody.querySelectorAll('[data-save-prod]').forEach((btn) => {
+          btn.addEventListener('click', () => saveSingleProduct(btn.getAttribute('data-save-prod'), btn));
+        });
+        tbody.querySelectorAll('[data-stock-input], [data-price-input], [data-active-input]').forEach((inp) => {
+          inp.addEventListener('input', () => recordDraftFromRow(inp));
+          inp.addEventListener('change', () => recordDraftFromRow(inp));
+        });
+      };
+
+      const recordDraftFromRow = (inp) => {
+        const id = inp.getAttribute('data-stock-input') || inp.getAttribute('data-price-input') || inp.getAttribute('data-active-input');
+        if (!id) return;
+        const cur = pendingEdits.get(id) || {};
+        const stockEl = document.querySelector(`[data-stock-input="${id}"]`);
+        const priceEl = document.querySelector(`[data-price-input="${id}"]`);
+        const activeEl = document.querySelector(`[data-active-input="${id}"]`);
+        if (stockEl) cur.stock = stockEl.value;
+        if (priceEl) cur.price_rupees = priceEl.value;
+        if (activeEl) cur.is_active = Boolean(activeEl.checked);
+        pendingEdits.set(id, cur);
+      };
 
       content.innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
-          <input type="search" id="admin-prod-search" class="search-input" style="max-width:340px;" placeholder="Filter by SKU, name, or category..." value="${esc(searchQ)}">
+          <input type="search" id="admin-prod-search" class="search-input" style="max-width:340px;" placeholder="Filter by SKU, name, or category..." value="${esc(prodSearchQuery)}">
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
             <button type="button" class="btn btn-gold btn-sm" id="save-all-stock-btn">Save All Modified Rows</button>
           </div>
@@ -147,42 +207,16 @@
                 <th>Action</th>
               </tr>
             </thead>
-            <tbody>
-              ${filtered
-                .map(
-                  (p) => `
-                <tr data-prod-row="${esc(p.id)}">
-                  <td>
-                    <div style="display:flex;align-items:center;gap:10px;">
-                      <img src="${esc(p.image_path)}" alt="" style="width:44px;height:48px;object-fit:contain;background:var(--bg-soft);border-radius:6px;padding:2px;">
-                      <div>
-                        <div style="font-weight:700;">${esc(p.name_en)}</div>
-                        <div style="font-size:0.75rem;color:var(--ink-light);">${esc(p.size_label)} • ${esc(p.unit)}</div>
-                      </div>
-                    </div>
-                  </td>
-                  <td><div style="font-weight:600;">${esc(p.sku)}</div><div style="font-size:0.75rem;color:var(--ink-light);">${esc(p.category)}</div></td>
-                  <td><input type="number" min="1" step="1" class="price-input" data-price-input="${esc(p.id)}" value="${Math.round(p.price_paise / 100)}"></td>
-                  <td>
-                    <div style="display:flex;align-items:center;gap:6px;">
-                      <input type="number" min="0" max="9999" step="1" class="stock-input" data-stock-input="${esc(p.id)}" value="${p.stock}">
-                      ${p.stock === 0 ? '<span class="status-chip status-failed">Out</span>' : p.stock <= 2 ? '<span class="status-chip status-pending">Low</span>' : ''}
-                    </div>
-                  </td>
-                  <td><input type="checkbox" data-active-input="${esc(p.id)}" ${p.is_active ? 'checked' : ''} style="width:18px;height:18px;accent-color:var(--maroon);"></td>
-                  <td><button type="button" class="btn btn-primary btn-sm" data-save-prod="${esc(p.id)}">Save</button></td>
-                </tr>`
-                )
-                .join('')}
-            </tbody>
+            <tbody id="admin-inv-tbody"></tbody>
           </table>
         </div>`;
 
-      document.getElementById('admin-prod-search')?.addEventListener('input', renderTab);
-      document.querySelectorAll('[data-save-prod]').forEach((btn) => {
-        btn.addEventListener('click', () => saveSingleProduct(btn.getAttribute('data-save-prod'), btn));
+      renderInventoryRows();
+      document.getElementById('admin-prod-search')?.addEventListener('input', (e) => {
+        prodSearchQuery = e.target.value;
+        renderInventoryRows(); // keeps search box focus & cursor intact!
       });
-      document.getElementById('save-all-stock-btn')?.addEventListener('click', saveAllProducts);
+      document.getElementById('save-all-stock-btn')?.addEventListener('click', (e) => saveAllProducts(e.currentTarget));
     } else if (activeTab === 'orders') {
       content.innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
@@ -292,9 +326,19 @@
   }
 
   async function saveSingleProduct(id, btn) {
-    const stock = Number(document.querySelector(`[data-stock-input="${id}"]`)?.value);
-    const price_rupees = Number(document.querySelector(`[data-price-input="${id}"]`)?.value);
+    const rawStock = document.querySelector(`[data-stock-input="${id}"]`)?.value ?? '';
+    const rawPrice = document.querySelector(`[data-price-input="${id}"]`)?.value ?? '';
+    const stock = rawStock.trim() === '' ? NaN : Number(rawStock);
+    const price_rupees = rawPrice.trim() === '' ? NaN : Number(rawPrice);
     const is_active = Boolean(document.querySelector(`[data-active-input="${id}"]`)?.checked);
+    if (!Number.isInteger(stock) || stock < 0 || stock > 9999) {
+      toast('Enter a valid whole stock number (0–9999).');
+      return;
+    }
+    if (!Number.isFinite(price_rupees) || price_rupees < 1) {
+      toast('Enter a valid price (₹1 or higher).');
+      return;
+    }
     const orig = btn.textContent;
     btn.disabled = true; btn.textContent = '...';
     try {
@@ -304,10 +348,9 @@
       });
       const p = products.find((x) => x.id === id);
       if (p) { p.stock = stock; p.price_paise = Math.round(price_rupees * 100); p.is_active = is_active ? 1 : 0; }
+      pendingEdits.delete(id);
       toast(`✓ Saved ${p?.sku || id} (stock: ${stock}, ₹${price_rupees})`);
-      renderStats({
-        ...(await api('/api/admin/stats')).stats,
-      });
+      try { renderStats((await api('/api/admin/stats')).stats || {}); } catch {}
     } catch (err) {
       toast(err.message);
     } finally {
@@ -315,33 +358,41 @@
     }
   }
 
-  async function saveAllProducts() {
+  async function saveAllProducts(btn) {
     const updates = [];
-    document.querySelectorAll('[data-prod-row]').forEach((row) => {
-      const id = row.getAttribute('data-prod-row');
-      const stock = Number(document.querySelector(`[data-stock-input="${id}"]`)?.value);
-      const price_rupees = Number(document.querySelector(`[data-price-input="${id}"]`)?.value);
-      const is_active = Boolean(document.querySelector(`[data-active-input="${id}"]`)?.checked);
-      const orig = products.find((x) => x.id === id);
-      if (!orig) return;
-      if (
-        orig.stock !== stock ||
-        Math.round(orig.price_paise / 100) !== Math.round(price_rupees) ||
-        Boolean(orig.is_active) !== is_active
-      ) {
-        updates.push({ id, stock, price_rupees, is_active });
+    for (const p of products) {
+      const draft = pendingEdits.get(p.id);
+      if (!draft) continue;
+      const stock = draft.stock !== undefined ? (String(draft.stock).trim() === '' ? NaN : Number(draft.stock)) : p.stock;
+      const price_rupees = draft.price_rupees !== undefined ? (String(draft.price_rupees).trim() === '' ? NaN : Number(draft.price_rupees)) : Math.round(p.price_paise / 100);
+      const is_active = draft.is_active !== undefined ? Boolean(draft.is_active) : Boolean(p.is_active);
+      if (!Number.isInteger(stock) || stock < 0 || stock > 9999 || !Number.isFinite(price_rupees) || price_rupees < 1) {
+        toast(`Fix invalid stock/price for ${p.sku} before saving.`);
+        return;
       }
-    });
+      if (
+        p.stock !== stock ||
+        Math.round(p.price_paise / 100) !== Math.round(price_rupees) ||
+        Boolean(p.is_active) !== is_active
+      ) {
+        updates.push({ id: p.id, stock, price_rupees, is_active });
+      }
+    }
     if (updates.length === 0) {
       toast('No changes to save.');
       return;
     }
+    const orig = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = 'Saving...'; }
     try {
       await api('/api/admin/products', { method: 'PATCH', body: JSON.stringify({ updates }) });
+      pendingEdits.clear();
       toast(`✓ Updated ${updates.length} products!`);
       await loadAll();
     } catch (err) {
       toast(err.message);
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = orig; }
     }
   }
 

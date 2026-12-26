@@ -1,143 +1,142 @@
 # Rupraj Collection — Handmade Woolen Rangoli Store
 
-Production-ready, **free-to-host** e-commerce storefront for **ruprajcollection.pages.dev** built with:
-- **Frontend:** Static HTML + Boutique CSS + Zero-Dependency JS (instant **EN / हिन्दी / मराठी** language toggle, full SEO, JSON-LD `Product`, `BreadcrumbList`, `FAQPage`, `Store`, and `WebSite` schemas, `sitemap.xml`, `robots.txt`).
-- **Hosting & CDN:** **Cloudflare Pages** (Free tier — unlimited bandwidth, global CDN, free SSL).
-- **Backend API:** **Cloudflare Pages Functions** (`/functions/api/*` — Free tier: 100k requests/day).
-- **Database:** **Cloudflare D1** SQLite (Free tier) for live stock, prices, orders, numbered invoices, and custom inquiries.
-- **Payments:** **Razorpay** (UPI, Cards, NetBanking, Wallets) with **strict server-side price recalculation**, HMAC signature verification, webhook backup, and automatic stock decrement.
-- **Admin Dashboard:** `/admin/` to edit stock & prices for all 51 items, view paid orders, open/print PDF invoices, update courier tracking, send 1-click WhatsApp updates, and export CSV.
+Live production e-commerce storefront for **Rupraj Collection** (`Woolen Rangoli by Rupali`), handmade in **Nashik, Maharashtra, India**.
+
+- **Live Storefront:** https://ruprajcollection.pages.dev
+- **Admin Dashboard:** https://ruprajcollection.pages.dev/admin/ *(protected by `ADMIN_TOKEN`)*
+- **Email:** ruprajcollection@gmail.com
+- **Phone / WhatsApp:** +91 9403164798
+- **Instagram:** [@rupraj_collection](https://www.instagram.com/rupraj_collection/)
+- **Facebook:** [Rupraj Collection By Rupali](https://www.facebook.com/share/1AGU9yJCvZ/)
+- **Developer:** [Rupraj](https://rupraj.co.in)
 
 ---
 
-## Beginner Step-by-Step Setup & Go-Live Guide
+## Architecture (100% Free-Tier Hosting)
 
-### Step 1: Test Locally (Right Now)
-1. Install **Wrangler** (optional — `npx wrangler` works automatically):
-   ```bash
-   cd "/Users/mohit/Documents/rupraj collection"
-   cp .dev.vars.example .dev.vars
-   ```
-2. Open `.dev.vars` and fill in:
-   - `RAZORPAY_KEY_ID` (your Razorpay **Test** key starting with `rzp_test_...`)
-   - `RAZORPAY_KEY_SECRET` (your Razorpay Test secret)
-   - `ADMIN_TOKEN` (pick any strong password to unlock `/admin/`)
-   - `INVOICE_SIGNING_SECRET` (pick any long random text)
-3. Initialize your local free D1 database and seed all 51 products:
-   ```bash
-   npm run db:init:local
-   ```
-4. Start the local server (builds site + runs Functions + local D1):
-   ```bash
-   npm run dev
-   ```
-5. Open:
-   - Storefront: `http://localhost:8788`
-   - Admin Panel: `http://localhost:8788/admin/`
-
-> Note: Never commit `.dev.vars` to GitHub — it is already listed in `.gitignore`.
+| Layer | Technology | Purpose |
+| --- | --- | --- |
+| **Storefront** | Static HTML, CSS, Zero-Dependency JS | 66 pages (Home, Shop, 51 Product pages, Policy/Info/App pages, 404) |
+| **Languages** | Built-in `i18n.js` + `data/i18n.json` | Instant **English / हिन्दी / मराठी** toggle saved in `localStorage` |
+| **SEO & Schema** | JSON-LD + Image Sitemap + GSC Meta | `Store`, `WebSite`, `Product` (51), `CollectionPage`/`ItemList`, `BreadcrumbList`, `FAQPage`, `AboutPage`, `ContactPage` |
+| **Hosting & CDN** | **Cloudflare Pages** (Free) | Global CDN, automatic HTTPS, zero bandwidth fees |
+| **Backend API** | **Cloudflare Pages Functions** (`/functions/api/*`) | Server-side order creation, price recalculation, Razorpay verification, webhooks, invoices, admin API |
+| **Database** | **Cloudflare D1** (`rupraj-collection-db`) | Live product prices & stock, orders, line items, fiscal-year invoice counter, inquiries |
+| **Payments** | **Razorpay Standard Checkout** (Web Crypto HMAC-SHA256) | UPI, Cards, NetBanking, Wallets — zero Node polyfills |
 
 ---
 
-### Step 2: Create & Push to GitHub (`Masterpiece-1802/ruprajcollection`)
-1. Go to **https://github.com/new** while logged into `Masterpiece-1802`.
-2. Repository name: **`ruprajcollection`**
-3. Keep it **Private** (recommended) or Public. **Do NOT** check "Add README" or ".gitignore".
-4. Click **Create repository**.
-5. Run these commands in Terminal:
-   ```bash
-   cd "/Users/mohit/Documents/rupraj collection"
-   git init -b main
-   git add .
-   git commit -m "Initial production storefront for Rupraj Collection"
-   git remote add origin https://github.com/Masterpiece-1802/ruprajcollection.git
-   git push -u origin main
-   ```
+## Store Policies & Features
+
+- **Catalog:** 51 authentic handmade woolen rangoli designs across 7 categories (*Lakshmi Pavle, Floral Rangolis, Diya & Corners, Umbra Patti Runners, Chaurang Covers, Puja & Thali Decor, Grand Centerpieces*), all images optimized to WebP (`800–1000 px` wide, strictly `< 200 KB`).
+- **Delivery:** Estimated **15–20 days** across India. **FREE delivery on orders ₹999 & above**; flat **₹99** delivery below ₹999.
+- **Security:** `POST /api/create-order` ignores any client-submitted prices/totals and recalculates everything strictly from D1 (`price_paise` + shipping). Payments are verified via constant-time `HMAC-SHA256(order_id + "|" + payment_id, RAZORPAY_KEY_SECRET)`.
+- **Invoices:** Atomic sequential retail invoices (`RC/2026-27/0001`, …) accessible via HMAC-signed URLs (`/invoice/?order=...&token=...`) with clean A4 print / Save as PDF styling.
+- **Returns & Refunds:** Strict **continuous, uncut 360° unboxing video proof** required within 48 hours of delivery for any damage/wrong-item claim; acknowledged via mandatory checkout checkbox.
+- **Razorpay Verification Pages:** `/privacy-policy/`, `/terms-and-conditions/`, `/shipping-policy/`, `/refund-cancellation-policy/`, `/contact/`, `/about/`, `/faq/`.
 
 ---
 
-### Step 3: Create Free Cloudflare D1 Database
-1. Create a free account at **https://dash.cloudflare.com**.
-2. In Terminal, sign in:
-   ```bash
-   npx wrangler login
-   ```
-3. Create the database:
-   ```bash
-   npx wrangler d1 create rupraj-collection-db
-   ```
-4. Copy the `database_id` printed in your terminal and paste it into **`wrangler.toml`** replacing `00000000-0000-0000-0000-000000000000`.
-5. Run the database schema and seed all 51 handmade items:
-   ```bash
-   npm run db:init:remote
-   ```
-6. Commit & push the updated `wrangler.toml`:
-   ```bash
-   git add wrangler.toml
-   git commit -m "Link Cloudflare D1 database ID"
-   git push
-   ```
+## Project Structure
+
+```text
+├── data/
+│   ├── products.json        # Single source of truth for the 51 catalog items (EN/HI/MR)
+│   └── i18n.json            # Full UI translations (EN / HI / MR)
+├── functions/api/           # Cloudflare Pages Functions (serverless backend)
+│   ├── products.js          # GET live stock & prices
+│   ├── create-order.js      # POST server-recalculated Razorpay order creation
+│   ├── verify-payment.js    # POST HMAC-SHA256 signature verification + invoice + stock decrement
+│   ├── razorpay-webhook.js  # POST webhook backup confirmation
+│   ├── order-invoice.js     # GET HMAC-protected invoice data
+│   ├── track-order.js       # POST customer order & invoice lookup
+│   ├── inquiry.js           # POST custom/bulk inquiry form
+│   └── admin/               # Bearer ADMIN_TOKEN protected endpoints (stats, products, orders, inquiries)
+├── migrations/
+│   ├── 0001_init.sql        # D1 database schema
+│   └── 0002_seed_products.sql # Idempotent INSERT OR IGNORE seed for all 51 designs
+├── public/
+│   ├── favicon.svg
+│   └── assets/              # Optimized WebP images, OG image, icons, CSS, JS
+├── scripts/
+│   ├── build.mjs            # Builds dist/ (66 HTML pages, image sitemap, robots, manifest, _headers)
+│   ├── generate-seed.mjs    # Regenerates migrations/0002_seed_products.sql from data/products.json
+│   └── verify.mjs           # Automated QA (images, pages, SEO schemas, sitemap, JS syntax, security)
+├── server/utils.js          # Shared Web Crypto, validation, Razorpay REST, D1 atomic helpers
+├── wrangler.toml            # Cloudflare Pages & D1 config (rupraj-collection-db)
+└── LICENSE                  # Proprietary All Rights Reserved
+```
 
 ---
 
-### Step 4: Deploy on Cloudflare Pages (Free)
-1. In Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-2. Select **`Masterpiece-1802/ruprajcollection`**.
-3. Use these exact build settings:
-   - **Production branch:** `main`
-   - **Framework preset:** `None`
-   - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-4. Click **Save and Deploy**.
-5. After deployment, open your Pages project → **Settings** → **Bindings** → **Add**:
-   - **Variable name:** `DB`
-   - **Type:** D1 database
-   - **D1 database:** `rupraj-collection-db`
-6. Open **Settings** → **Variables and Secrets** → Add **Encrypted Secrets**:
-   - `RAZORPAY_KEY_ID` = `rzp_test_...` (replace with `rzp_live_...` after KYC!)
-   - `RAZORPAY_KEY_SECRET` = your matching secret
-   - `RAZORPAY_WEBHOOK_SECRET` = random secret matching Razorpay webhook settings
-   - `ADMIN_TOKEN` = strong admin password for `/admin/`
-   - `INVOICE_SIGNING_SECRET` = long random secret
-7. Click **Deployments** → **Retry deployment** (so bindings & secrets become live!).
+## Production Configuration Reference
+
+### Cloudflare D1 Database
+- **Database name:** `rupraj-collection-db`
+- **Binding name:** `DB` *(must remain uppercase `DB`)*
+- **Database ID:** `8645624a-49a6-4973-97cb-897458acf24c`
+
+### Required Encrypted Secrets (Cloudflare Pages → `ruprajcollection`)
+Set these via `wrangler pages secret put <NAME> --project-name=ruprajcollection` or in the Cloudflare Dashboard (**Settings → Variables and Secrets**):
+
+| Secret Name | Purpose |
+| --- | --- |
+| `RAZORPAY_KEY_ID` | Public key ID (`rzp_test_...` for testing, `rzp_live_...` for production) |
+| `RAZORPAY_KEY_SECRET` | Matching Razorpay secret (**never commit or expose in frontend**) |
+| `RAZORPAY_WEBHOOK_SECRET` | Shared secret for verifying Razorpay webhooks |
+| `ADMIN_TOKEN` | Admin dashboard password for `/admin/` (**minimum 8 characters**) |
+| `INVOICE_SIGNING_SECRET` | Secret key used to sign customer invoice URLs |
+
+*(Optional email invoices: add `RESEND_API_KEY` and `RESEND_FROM` if you later connect a Resend sender domain.)*
+
+### Razorpay Webhook Settings (Live Mode)
+- **URL:** `https://ruprajcollection.pages.dev/api/razorpay-webhook`
+- **Secret:** same value as `RAZORPAY_WEBHOOK_SECRET`
+- **Events:** `payment.captured`, `order.paid`, `payment.failed`
+- **Alert Email:** `ruprajcollection@gmail.com`
 
 ---
 
-### Step 5: Verify Live URL (`https://ruprajcollection.pages.dev`)
-Your site is live immediately on Cloudflare's free SSL subdomain: **`https://ruprajcollection.pages.dev`**.
-> **Note:** Do **not** enable GitHub Pages—GitHub Pages cannot run Cloudflare Pages Functions (`/api/*`) or D1. Cloudflare Pages automatically rebuilds whenever you push to `main`!
+## Common Commands
 
-*(Optional later:)* If you ever decide to attach a custom GoDaddy domain (`ruprajcollection.in`), add it in Cloudflare Pages → **Custom domains** and point your GoDaddy nameservers to Cloudflare.
+```bash
+# Build static site into dist/
+npm run build
 
----
+# Run full automated QA (images, pages, JSON-LD, sitemap, JS syntax, security invariants)
+npm run verify
 
-### Step 6: Razorpay Verification & Webhook Setup
-All required pages for Razorpay website verification are already live and linked in the footer:
-- Privacy Policy: `/privacy-policy/`
-- Terms & Conditions: `/terms-and-conditions/`
-- Shipping & Delivery Policy (15–20 days, ₹99 / free ₹999+): `/shipping-policy/`
-- Returns, Refunds & Cancellation Policy (strict unboxing video proof): `/refund-cancellation-policy/`
-- Contact Us (with full Nashik address, phone & email): `/contact/`
-- About / Our Story: `/about/`
+# Local development with local D1 + .dev.vars
+cp .dev.vars.example .dev.vars   # fill in your test keys locally (gitignored)
+npm run db:init:local
+npm run dev
 
-After Razorpay approves live mode:
-1. In Razorpay Dashboard → **Settings** → **Webhooks** → **Add New Webhook**:
-   - **URL:** `https://ruprajcollection.pages.dev/api/razorpay-webhook`
-   - **Secret:** same value as `RAZORPAY_WEBHOOK_SECRET` in Cloudflare
-   - **Events:** `payment.captured`, `order.paid`, `payment.failed`
-2. Replace `RAZORPAY_KEY_ID` and `RAZORPAY_KEY_SECRET` in Cloudflare with your **Live** keys, then trigger a redeploy.
+# Regenerate idempotent D1 seed SQL after editing data/products.json
+npm run seed:sql
 
----
+# Deploy latest build to Cloudflare Pages (ensure logged into ruprajcollection@gmail.com!)
+npx wrangler whoami
+npm run build && npm run verify && npx wrangler pages deploy dist --project-name=ruprajcollection --branch=main
+```
 
-### Step 7: Managing Stock, Prices & Orders (`/admin/`)
-1. Visit **`https://ruprajcollection.pages.dev/admin/`**.
-2. Sign in with your `ADMIN_TOKEN` password.
-3. Update stock count (or price / active toggle) for any of the 51 designs and click **Save** (or **Save All Modified Rows**). Changes appear immediately on the storefront AND are strictly enforced during checkout!
-4. Check paid orders, open/print PDF **Invoices**, update fulfillment status (`confirmed → crafting → packed → shipped → delivered`), enter courier tracking notes, click **WhatsApp ↗** to message customers in one click, or **Export Orders CSV**.
+> **Important:** Do **not** enable GitHub Pages — it cannot execute Cloudflare Pages Functions (`/api/*`) or D1. Always deploy via **Cloudflare Pages**.
 
 ---
 
-### Helpful Scripts
-- `npm run build` — Rebuilds static site into `dist/`.
-- `npm run seed:sql` — Regenerates `migrations/0002_seed_products.sql` (uses `INSERT OR IGNORE` so live stock is never overwritten).
-- `npm run verify` — Checks all 51 pages, image sizes (<200 KB & 800–1200 px wide), JSON-LD schemas, and JS syntax.
+## Google Search Console (SEO)
+- Verification meta tag (`google-site-verification`) is built into all indexable pages.
+- After deploying, click **Verify** in [Google Search Console](https://search.google.com/search-console) for URL prefix **`https://ruprajcollection.pages.dev/`**.
+- Submit **`https://ruprajcollection.pages.dev/sitemap.xml`** under **Sitemaps** (includes all 61 URLs + Google Image tags for all 51 product photos).
+
+---
+
+## Managing Stock & Orders (`/admin/`)
+1. Visit **https://ruprajcollection.pages.dev/admin/** and sign in with your `ADMIN_TOKEN` (8+ characters).
+2. Filter by SKU/name/category, adjust stock counts or prices (unsaved edits persist while filtering), and click **Save** or **Save All Modified Rows**.
+3. Under **Orders & Invoices**, open printable PDF invoices, update fulfillment status (`confirmed → crafting → packed → shipped → delivered`), enter courier tracking notes, send 1-click WhatsApp updates, or **Export Orders CSV**.
+4. Review custom/bulk requests under **Custom Inquiries**.
+
+---
+
+## License
+Copyright © 2026 **Rupraj Collection** (*Rupali Raju Shirsath*). All rights reserved. See [LICENSE](./LICENSE).

@@ -129,13 +129,65 @@ if (checkoutJs.includes('items.map((it) => ({ id: it.id, quantity: it.quantity }
   fail('Security invariant check failed on checkout/create-order');
 }
 
-// 7. Verify footer credit links to rupraj.co.in
+// 7. Verify footer credit links to rupraj.co.in, GSC verification, email, socials, and LICENSE
 const homeHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
 if (homeHtml.includes('https://rupraj.co.in') && homeHtml.includes('Developed with')) {
   ok('Footer credit links to https://rupraj.co.in');
 } else {
   fail('Missing rupraj.co.in credit in footer');
 }
+
+const gscTag = '<meta name="google-site-verification" content="8_uQ7Pi_OAypumXM6rm_ms_ERyrbg-UYGT64_58kcyQ">';
+if (homeHtml.includes(gscTag)) ok('Google Search Console verification meta tag present');
+else fail('Missing Google Search Console verification meta tag');
+
+if (homeHtml.includes('ruprajcollection@gmail.com') && homeHtml.includes('rupraj_collection') && homeHtml.includes('facebook.com/share/1AGU9yJCvZ')) {
+  ok('Store email, Instagram, and Facebook verified in built HTML');
+} else {
+  fail('Missing store email or social links in built HTML');
+}
+
+if (fs.existsSync(path.join(ROOT, 'LICENSE'))) ok('LICENSE file present');
+else fail('Missing LICENSE file');
+
+// 8. Image sitemap + Merchant Listing fields + unique titles/descriptions + zero broken internal links
+const imgTags = (sitemap.match(/<image:image>/g) || []).length;
+if (imgTags === 51) ok(`Google Image Sitemap contains all ${imgTags} product images`);
+else fail(`Expected 51 <image:image> tags in sitemap.xml, got ${imgTags}`);
+
+const titles = new Set();
+const descs = new Set();
+let brokenLinks = 0;
+let missingReturnLink = 0;
+for (const f of htmlFiles) {
+  const rel = path.relative(DIST, f);
+  const txt = fs.readFileSync(f, 'utf8');
+  const tm = txt.match(/<title>(.*?)<\/title>/s);
+  const dm = txt.match(/<meta name="description" content="(.*?)"/s);
+  const cm = txt.match(/<link rel="canonical" href="(.*?)"/s);
+  if (!tm || !dm || !cm) fail(`Missing title/description/canonical in ${rel}`);
+  else {
+    if (titles.has(tm[1])) fail(`Duplicate title in ${rel}: ${tm[1]}`);
+    if (descs.has(dm[1])) fail(`Duplicate description in ${rel}`);
+    titles.add(tm[1]);
+    descs.add(dm[1]);
+  }
+  if (rel.startsWith('product/') && (!txt.includes('priceValidUntil') || !txt.includes('merchantReturnLink'))) {
+    missingReturnLink++;
+  }
+  for (const m of txt.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+    const clean = m[1].split('?')[0].split('#')[0];
+    if (!clean || clean.startsWith('/api/')) continue;
+    const target = clean.endsWith('/') ? path.join(DIST, clean, 'index.html') : path.join(DIST, clean);
+    if (!fs.existsSync(target)) {
+      fail(`Broken internal link in ${rel}: ${m[1]}`);
+      brokenLinks++;
+    }
+  }
+}
+if (brokenLinks === 0) ok(`Zero broken internal links/assets across ${htmlFiles.length} HTML pages`);
+if (missingReturnLink === 0) ok('All 51 Product schemas include priceValidUntil and merchantReturnLink');
+else fail(`${missingReturnLink} product pages missing priceValidUntil/merchantReturnLink`);
 
 if (failures > 0) {
   console.error(`\nVerification FAILED with ${failures} error(s).`);

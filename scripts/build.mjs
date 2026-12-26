@@ -12,8 +12,30 @@ const WA_NUMBER = '919403164798';
 const EMAIL = 'ruprajcollection@gmail.com';
 const INSTAGRAM_URL = 'https://www.instagram.com/rupraj_collection/';
 const FACEBOOK_URL = 'https://www.facebook.com/share/1AGU9yJCvZ/';
+const GSC_VERIFICATION = '8_uQ7Pi_OAypumXM6rm_ms_ERyrbg-UYGT64_58kcyQ';
 const ADDRESS = 'Aakar Elite, Near Ved Mandir, Tidke Colony, Nashik - 422002, Maharashtra, India';
 const TODAY = new Date().toISOString().slice(0, 10);
+
+function smartTruncate(text, maxLen = 155) {
+  const clean = String(text ?? '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return (lastSpace > maxLen * 0.6 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:\-–—]+$/, '') + '…';
+}
+
+function breadcrumbJsonLd(items) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map(([name, relPath], idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name,
+      item: `${SITE_URL}${relPath}`,
+    })),
+  };
+}
 
 const products = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/products.json'), 'utf8'));
 const i18n = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/i18n.json'), 'utf8'));
@@ -123,6 +145,24 @@ function orgJsonLd() {
         email: EMAIL,
         priceRange: '₹100 - ₹2000',
         currenciesAccepted: 'INR',
+        paymentAccepted: 'UPI, Credit Card, Debit Card, Net Banking, Wallets',
+        areaServed: { '@type': 'Country', name: 'India' },
+        openingHoursSpecification: [
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+            opens: '10:00',
+            closes: '19:00',
+          },
+        ],
+        contactPoint: {
+          '@type': 'ContactPoint',
+          telephone: '+91-9403164798',
+          email: EMAIL,
+          contactType: 'customer service',
+          areaServed: 'IN',
+          availableLanguage: ['English', 'Hindi', 'Marathi'],
+        },
         address: {
           '@type': 'PostalAddress',
           streetAddress: 'Aakar Elite, Near Ved Mandir, Tidke Colony',
@@ -156,6 +196,9 @@ function renderLayout({
   description,
   canonicalPath,
   ogImage = `${SITE_URL}/assets/images/og-image.jpg`,
+  ogImageWidth = 1200,
+  ogImageHeight = 630,
+  ogImageAlt = 'Rupraj Collection — Handmade Woolen Rangoli by Rupali',
   ogType = 'website',
   noindex = false,
   activeNav = '',
@@ -194,7 +237,11 @@ function renderLayout({
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
+  <meta name="author" content="Rupraj Collection — Rupali Raju Shirsath">
+  <meta name="geo.region" content="IN-MH">
+  <meta name="geo.placename" content="Nashik">
   <meta name="robots" content="${noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'}">
+  ${!noindex ? `<meta name="google-site-verification" content="${GSC_VERIFICATION}">` : ''}
   <link rel="canonical" href="${esc(canonicalUrl)}">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
@@ -207,11 +254,17 @@ function renderLayout({
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${esc(canonicalUrl)}">
   <meta property="og:image" content="${esc(ogImage)}">
+  <meta property="og:image:width" content="${ogImageWidth}">
+  <meta property="og:image:height" content="${ogImageHeight}">
+  <meta property="og:image:alt" content="${esc(ogImageAlt)}">
   <meta property="og:locale" content="en_IN">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="mr_IN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${esc(ogImage)}">
+  <meta name="twitter:image:alt" content="${esc(ogImageAlt)}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -390,17 +443,19 @@ function renderLayout({
 </html>`;
 }
 
-function productCardHtml(p) {
+function productCardHtml(p, idx = -1) {
   const badgeHtml = p.badge
     ? `<span class="badge badge-${p.badge}" data-i18n="badge.${p.badge}">${esc(i18n.en[`badge.${p.badge}`])}</span>`
     : '<span></span>';
   const stockText = p.defaultStock <= 2 ? `Only ${p.defaultStock} left` : `${p.defaultStock} in stock`;
   const stockCls = p.defaultStock <= 2 ? 'badge-stock-low' : 'badge-stock-ok';
+  const imgLoading = idx >= 0 && idx < 4 ? 'loading="eager"' : 'loading="lazy"';
+  const imgPriority = idx >= 0 && idx < 2 ? ' fetchpriority="high"' : '';
 
   return `<article class="product-card" data-product-id="${esc(p.id)}">
     <div class="product-media">
       <a href="/product/${esc(p.slug)}/" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;">
-        <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 540w, ${esc(p.image)} 900w" sizes="(max-width:780px) 46vw, 270px" width="${p.thumbWidth}" height="${p.thumbHeight}" alt="${esc(p.name.en)}" loading="lazy" decoding="async">
+        <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 540w, ${esc(p.image)} 900w" sizes="(max-width:780px) 46vw, 270px" width="${p.thumbWidth}" height="${p.thumbHeight}" alt="${esc(p.name.en)}" ${imgLoading}${imgPriority} decoding="async">
       </a>
       <div class="badge-stack">${badgeHtml}<span data-stock-for="${esc(p.id)}"><span class="badge ${stockCls}">${stockText}</span></span></div>
       <button type="button" class="quick-view-btn" data-quick-view="${esc(p.id)}" data-i18n="card.quickView">Quick View</button>
@@ -506,7 +561,7 @@ const homeBody = `
     </div>
 
     <div class="product-grid">
-      ${featured.map(productCardHtml).join('')}
+      ${featured.map((p, i) => productCardHtml(p, i)).join('')}
     </div>
   </div>
 </section>
@@ -683,6 +738,25 @@ const shopBody = `
 </section>
 `;
 
+const shopSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'All 51 Handmade Woolen Rangolis — Rupraj Collection',
+  url: `${SITE_URL}/shop/`,
+  description: 'Full catalog of 51 handmade washable woolen rangolis crafted in Nashik, Maharashtra.',
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: products.length,
+    itemListElement: products.map((p, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `${SITE_URL}/product/${p.slug}/`,
+      name: p.name.en,
+      image: `${SITE_URL}${p.image}`,
+    })),
+  },
+};
+
 writeFile(
   'shop/index.html',
   renderLayout({
@@ -691,6 +765,7 @@ writeFile(
       'Browse our full collection of handmade washable woolen rangolis—Lakshmi Pavle, Swastik Chaurang covers, lotus mats, diya pairs, umbra patti runners & grand mandalas.',
     canonicalPath: '/shop/',
     activeNav: 'shop',
+    jsonLd: [shopSchema, breadcrumbJsonLd([['Home', '/'], ['Shop', '/shop/']])],
     bodyHtml: shopBody,
     extraScripts: ['/assets/js/shop.js'],
   })
@@ -727,6 +802,7 @@ for (const p of products) {
       url: `${SITE_URL}/product/${p.slug}/`,
       priceCurrency: 'INR',
       price: String(p.price),
+      priceValidUntil: '2027-12-31',
       availability: p.defaultStock > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
       itemCondition: 'https://schema.org/NewCondition',
       shippingDetails: {
@@ -745,6 +821,9 @@ for (const p of products) {
         returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
         merchantReturnDays: 2,
         returnMethod: 'https://schema.org/ReturnByMail',
+        returnFees: 'https://schema.org/FreeReturn',
+        refundType: 'https://schema.org/FullRefund',
+        merchantReturnLink: `${SITE_URL}/refund-cancellation-policy/`,
       },
     },
   };
@@ -861,9 +940,12 @@ for (const p of products) {
     `product/${p.slug}/index.html`,
     renderLayout({
       title: `${p.name.en} (${formatINR(p.price)}) | Rupraj Collection`,
-      description: `${p.description.en.slice(0, 150)}... Handmade woolen rangoli by Rupali, Nashik.`,
+      description: smartTruncate(`${p.description.en} Handmade woolen rangoli by Rupali, Nashik. Free delivery ₹999+.`, 158),
       canonicalPath: `/product/${p.slug}/`,
       ogImage: `${SITE_URL}${p.image}`,
+      ogImageWidth: p.width,
+      ogImageHeight: p.height,
+      ogImageAlt: p.name.en,
       ogType: 'product',
       activeNav: 'shop',
       jsonLd: [productSchema, breadcrumbSchema],
@@ -1029,6 +1111,7 @@ writeFile(
     description: 'Track your handmade woolen rangoli order status and access your payment invoice.',
     canonicalPath: '/track-order/',
     activeNav: 'track',
+    jsonLd: breadcrumbJsonLd([['Home', '/'], ['Track Order', '/track-order/']]),
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
@@ -1069,6 +1152,16 @@ writeFile(
     description: 'Meet Rupali Raju Shirsath of Rupraj Collection in Nashik, Maharashtra. Handcrafted washable woolen rangolis made with devotion for Indian homes.',
     canonicalPath: '/about/',
     activeNav: 'about',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'AboutPage',
+        name: 'Our Story — Rupraj Collection',
+        url: `${SITE_URL}/about/`,
+        mainEntity: { '@id': `${SITE_URL}/#store` },
+      },
+      breadcrumbJsonLd([['Home', '/'], ['Our Story', '/about/']]),
+    ],
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
@@ -1134,6 +1227,16 @@ writeFile(
     description: 'Contact Rupali Raju Shirsath at Rupraj Collection, Nashik for handmade woolen rangoli orders, wedding gifts, and custom sizes. Call/WhatsApp +91 9403164798.',
     canonicalPath: '/contact/',
     activeNav: 'contact',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ContactPage',
+        name: 'Contact Us — Rupraj Collection',
+        url: `${SITE_URL}/contact/`,
+        mainEntity: { '@id': `${SITE_URL}/#store` },
+      },
+      breadcrumbJsonLd([['Home', '/'], ['Contact', '/contact/']]),
+    ],
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
@@ -1212,6 +1315,7 @@ writeFile(
     title: 'Privacy Policy | Rupraj Collection',
     description: 'How Rupraj Collection collects, protects, and uses customer information when placing orders through ruprajcollection.pages.dev.',
     canonicalPath: '/privacy-policy/',
+    jsonLd: breadcrumbJsonLd([['Home', '/'], ['Privacy Policy', '/privacy-policy/']]),
     bodyHtml: `
     <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a> › <span>Privacy Policy</span></nav><h1 class="page-title" data-i18n="footer.privacy">Privacy Policy</h1></div></section>
     <section class="section-tight"><div class="container"><div class="prose-card">
@@ -1247,6 +1351,7 @@ writeFile(
     title: 'Terms & Conditions | Rupraj Collection',
     description: 'Terms and conditions governing purchases, pricing, handmade variations, intellectual property, and dispute jurisdiction at Rupraj Collection.',
     canonicalPath: '/terms-and-conditions/',
+    jsonLd: breadcrumbJsonLd([['Home', '/'], ['Terms & Conditions', '/terms-and-conditions/']]),
     bodyHtml: `
     <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a> › <span>Terms & Conditions</span></nav><h1 class="page-title" data-i18n="footer.terms">Terms & Conditions</h1></div></section>
     <section class="section-tight"><div class="container"><div class="prose-card">
@@ -1276,6 +1381,7 @@ writeFile(
     title: 'Shipping & Delivery Policy | Rupraj Collection',
     description: 'Estimated 15–20 days delivery across India. Free shipping on orders ₹999 & above, ₹99 flat delivery below ₹999. Safe protective packaging from Nashik.',
     canonicalPath: '/shipping-policy/',
+    jsonLd: breadcrumbJsonLd([['Home', '/'], ['Shipping & Delivery Policy', '/shipping-policy/']]),
     bodyHtml: `
     <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a> › <span>Shipping & Delivery Policy</span></nav><h1 class="page-title" data-i18n="footer.shipping">Shipping & Delivery Policy</h1></div></section>
     <section class="section-tight"><div class="container"><div class="prose-card">
@@ -1310,6 +1416,7 @@ writeFile(
     title: 'Returns, Refunds & Cancellation Policy | Rupraj Collection',
     description: 'Strict unboxing video proof policy for handmade woolen rangoli damage claims. Read cancellation rules, eligibility criteria, and refund timelines.',
     canonicalPath: '/refund-cancellation-policy/',
+    jsonLd: breadcrumbJsonLd([['Home', '/'], ['Returns, Refunds & Cancellation Policy', '/refund-cancellation-policy/']]),
     bodyHtml: `
     <section class="page-hero"><div class="container"><nav class="breadcrumb"><a href="/">Home</a> › <span>Returns, Refunds & Cancellation</span></nav><h1 class="page-title" data-i18n="footer.refund">Returns, Refunds & Cancellation Policy</h1></div></section>
     <section class="section-tight"><div class="container"><div class="prose-card">
@@ -1404,7 +1511,7 @@ writeFile(
     description: 'Frequently asked questions about Rupraj Collection handmade woolen rangolis: washing care, 15–20 day delivery, free shipping on ₹999+, unboxing video proof & Razorpay payments.',
     canonicalPath: '/faq/',
     activeNav: 'faq',
-    jsonLd: faqSchema,
+    jsonLd: [faqSchema, breadcrumbJsonLd([['Home', '/'], ['FAQ', '/faq/']])],
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
@@ -1511,13 +1618,15 @@ const sitemapEntries = [
     (u) => `  <url><loc>${SITE_URL}${u.loc}</loc><lastmod>${TODAY}</lastmod><changefreq>${u.freq}</changefreq><priority>${u.prio}</priority></url>`
   ),
   ...products.map(
-    (p) => `  <url><loc>${SITE_URL}/product/${p.slug}/</loc><lastmod>${TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>`
+    (p) =>
+      `  <url><loc>${SITE_URL}/product/${p.slug}/</loc><lastmod>${TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>` +
+      `<image:image><image:loc>${SITE_URL}${p.image}</image:loc><image:title>${esc(p.name.en)}</image:title></image:image></url>`
   ),
 ];
 
 writeFile(
   'sitemap.xml',
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.join('\n')}\n</urlset>\n`
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${sitemapEntries.join('\n')}\n</urlset>\n`
 );
 
 writeFile(
@@ -1552,6 +1661,7 @@ writeFile(
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
 
 /assets/images/*
   Cache-Control: public, max-age=31536000, immutable
@@ -1569,6 +1679,12 @@ writeFile(
 /invoice/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
+
+/cart/*
+  X-Robots-Tag: noindex, nofollow
+
+/checkout/*
+  X-Robots-Tag: noindex, nofollow
 `
 );
 

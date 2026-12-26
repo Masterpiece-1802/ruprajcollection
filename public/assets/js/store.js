@@ -504,8 +504,8 @@
         const qty = addBtn.hasAttribute('data-use-pdp-qty') && qtyInput ? Number(qtyInput.textContent) || 1 : 1;
         const closeQv = addBtn.hasAttribute('data-close-qv');
         if (closeQv) document.getElementById('quickview-modal')?.classList.remove('open');
-        addToCart(id, qty, !addBtn.hasAttribute('data-buy-now'));
-        if (addBtn.hasAttribute('data-buy-now')) {
+        const added = addToCart(id, qty, !addBtn.hasAttribute('data-buy-now'));
+        if (addBtn.hasAttribute('data-buy-now') && added) {
           window.location.href = '/checkout/';
         }
         return;
@@ -550,11 +550,13 @@
         return;
       }
       if (e.target.closest('[data-open-menu]')) {
-        document.getElementById('mobile-nav')?.classList.add('open');
+        const nav = document.getElementById('mobile-nav');
+        if (nav) { nav.classList.add('open'); nav.setAttribute('aria-hidden', 'false'); }
         return;
       }
       if (e.target.closest('[data-close-menu]') || e.target.id === 'mobile-nav') {
-        document.getElementById('mobile-nav')?.classList.remove('open');
+        const nav = document.getElementById('mobile-nav');
+        if (nav) { nav.classList.remove('open'); nav.setAttribute('aria-hidden', 'true'); }
         return;
       }
       if (e.target.closest('[data-close-modal]') || e.target.classList.contains('modal-backdrop')) {
@@ -566,7 +568,8 @@
       if (e.key === 'Escape') {
         closeCartDrawer();
         document.querySelectorAll('.modal-backdrop.open').forEach((m) => m.classList.remove('open'));
-        document.getElementById('mobile-nav')?.classList.remove('open');
+        const nav = document.getElementById('mobile-nav');
+        if (nav) { nav.classList.remove('open'); nav.setAttribute('aria-hidden', 'true'); }
       }
     });
 
